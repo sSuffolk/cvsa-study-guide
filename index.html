@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>CVSA Part A Study Guide — Expanded Edition — April 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c1117;--sf:#161b22;--sf2:#1c2128;--bd:#30363d;--tx:#e6edf3;--tx2:#8b949e;--ac:#58a6ff;--ac2:#3fb950;--wn:#d29922;--dg:#f85149;--pr:#bc8cff;--sw:280px}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans',-apple-system,sans-serif;background:var(--bg);color:var(--tx);line-height:1.7;font-size:15px}
+.sb{position:fixed;top:0;left:0;width:var(--sw);height:100vh;background:var(--sf);border-right:1px solid var(--bd);overflow-y:auto;z-index:100;transition:transform .3s;padding-bottom:2rem}
+.sb.closed{transform:translateX(-100%)}
+.sh{padding:1.2rem 1rem;border-bottom:1px solid var(--bd);position:sticky;top:0;background:var(--sf);z-index:2}
+.sh h2{font-size:.85rem;color:var(--ac);letter-spacing:.5px;text-transform:uppercase}.sh p{font-size:.7rem;color:var(--tx2);margin-top:2px}
+.ns{padding:.4rem 0;border-bottom:1px solid var(--bd)}.nt{font-size:.68rem;text-transform:uppercase;letter-spacing:.8px;color:var(--tx2);padding:.3rem 1rem;font-weight:600}
+.nl{display:block;padding:.35rem 1rem .35rem 1.3rem;color:var(--tx);text-decoration:none;font-size:.8rem;border-left:2px solid transparent;transition:all .15s;cursor:pointer}
+.nl:hover{background:var(--sf2);color:var(--ac);border-left-color:var(--ac)}.nl.active{color:var(--ac);border-left-color:var(--ac);background:rgba(88,166,255,.08);font-weight:600}
+.mn{margin-left:var(--sw);padding:2rem 3rem 4rem;max-width:960px;transition:margin .3s}.mn.full{margin-left:0}
+.hb{display:none;position:fixed;top:12px;left:12px;z-index:200;background:var(--sf);border:1px solid var(--bd);border-radius:6px;padding:8px 10px;cursor:pointer;color:var(--tx);font-size:1.2rem;line-height:1}
+.hero{margin-bottom:3rem}.hero h1{font-size:2rem;font-weight:700;border-bottom:3px solid var(--ac);display:inline-block;padding-bottom:.3rem}
+.hero .sub{color:var(--tx2);margin-top:.5rem;font-size:.95rem}
+.badge{display:inline-block;padding:2px 8px;border-radius:4px;font-size:.7rem;font-weight:600;margin-right:4px}
+.b-bl{background:rgba(88,166,255,.15);color:var(--ac)}.b-gr{background:rgba(63,185,80,.15);color:var(--ac2)}.b-yl{background:rgba(210,153,34,.15);color:var(--wn)}.b-pr{background:rgba(188,140,255,.15);color:var(--pr)}
+.mod{margin-bottom:3rem;scroll-margin-top:1.5rem;display:none}.mod.active{display:block}
+.mod h2{font-size:1.4rem;font-weight:700;color:var(--ac);padding-bottom:.5rem;border-bottom:1px solid var(--bd);margin-bottom:1.2rem}
+.mod h3{font-size:1.1rem;font-weight:600;color:var(--tx);margin:1.5rem 0 .6rem}.mod h4{font-size:.95rem;font-weight:600;color:var(--pr);margin:1.2rem 0 .4rem}
+.mod p{margin-bottom:.8rem}
+.rb{background:var(--sf2);border:1px solid var(--bd);border-left:3px solid var(--ac);border-radius:6px;padding:1rem 1.2rem;margin:1rem 0;font-size:.88rem}
+.rb .rt{font-family:'IBM Plex Mono',monospace;font-weight:600;color:var(--ac);font-size:.82rem;margin-bottom:.3rem}
+.rb .rl{font-size:.72rem;color:var(--tx2);word-break:break-all}.rb .rl a{color:var(--ac);text-decoration:none}
+.kp{background:rgba(63,185,80,.08);border:1px solid rgba(63,185,80,.25);border-radius:6px;padding:.8rem 1rem;margin:.8rem 0;font-size:.88rem}
+.kp::before{content:"✅ "}
+.wb{background:rgba(210,153,34,.08);border:1px solid rgba(210,153,34,.25);border-radius:6px;padding:.8rem 1rem;margin:.8rem 0;font-size:.88rem}
+.wb::before{content:"⚠️ "}
+.ob{background:rgba(248,81,73,.08);border:1px solid rgba(248,81,73,.25);border-radius:6px;padding:.8rem 1rem;margin:.8rem 0;font-size:.88rem}
+.ob::before{content:"🛑 OOS: "}
+.fb{background:rgba(188,140,255,.08);border:1px solid rgba(188,140,255,.25);border-radius:6px;padding:.8rem 1rem;margin:.8rem 0;font-size:.88rem}
+.fb::before{content:"🚜 FARM: "}
+.src{font-size:.72rem;color:var(--tx2);font-style:italic;margin-top:.3rem;display:block}
+.smr{background:linear-gradient(135deg,rgba(88,166,255,.08),rgba(63,185,80,.05));border:2px solid var(--ac);border-radius:8px;padding:1.2rem;margin:1.5rem 0}
+.smr h4{color:var(--ac);margin:0 0 .8rem;font-size:1rem}.smr li{margin-bottom:.3rem;font-size:.88rem}
+.smr ul{list-style:none;padding:0}.smr li::before{content:"✓ ";color:var(--ac2);font-weight:bold}
+table.it{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.85rem}
+.it th{background:var(--sf2);color:var(--ac);padding:.6rem .8rem;text-align:left;font-weight:600;border:1px solid var(--bd)}
+.it td{padding:.5rem .8rem;border:1px solid var(--bd);vertical-align:top}.it tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+.qz{margin-top:2rem}.qc{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+.qb{padding:.4rem .8rem;border-radius:6px;border:1px solid var(--bd);background:var(--sf2);color:var(--tx);cursor:pointer;font-family:inherit;font-size:.8rem}
+.qb:hover{border-color:var(--ac);color:var(--ac)}.qb.act{background:var(--ac);color:#000;border-color:var(--ac);font-weight:600}
+.qd{background:var(--sf);border:1px solid var(--bd);border-radius:8px;padding:1rem 1.2rem;margin-bottom:1rem}
+.qn{font-family:'IBM Plex Mono',monospace;color:var(--ac);font-size:.75rem;margin-bottom:.3rem}
+.qt{font-weight:500;margin-bottom:.6rem}
+.op{display:block;padding:.4rem .7rem;margin:.25rem 0;border-radius:5px;border:1px solid var(--bd);cursor:pointer;transition:all .15s;font-size:.85rem}
+.op:hover{border-color:var(--ac);background:rgba(88,166,255,.05)}.op.sel{border-color:var(--ac);background:rgba(88,166,255,.1)}
+.op.cor{border-color:var(--ac2)!important;background:rgba(63,185,80,.15)!important}.op.wrg{border-color:var(--dg)!important;background:rgba(248,81,73,.1)!important}
+.exp{margin-top:.5rem;padding:.5rem .7rem;background:var(--sf2);border-radius:5px;font-size:.8rem;color:var(--tx2);display:none}.exp.show{display:block}
+.sbar{background:var(--sf);border:1px solid var(--bd);border-radius:8px;padding:.8rem;margin-bottom:1rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+.sbar .sc{font-size:1.1rem;font-weight:700;color:var(--ac2)}
+.cbtn{padding:.4rem 1rem;background:var(--ac);color:#000;border:none;border-radius:6px;font-weight:600;cursor:pointer;font-family:inherit;font-size:.82rem}
+.cbtn:hover{opacity:.9}
+.ov{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:90}.ov.show{display:block}
+@media(max-width:900px){.sb{transform:translateX(-100%);width:280px}.sb.open{transform:translateX(0)}.mn{margin-left:0!important;padding:1rem .8rem 3rem}.hb{display:block}.hero h1{font-size:1.4rem}.mod h2{font-size:1.15rem}}
+@media(max-width:500px){body{font-size:14px}.mn{padding:.6rem .5rem 3rem}}
+</style>
+</head>
+<body>
+<button class="hb" onclick="tSb()" aria-label="Menu">☰</button>
+<div class="ov" onclick="tSb()"></div>
+<nav class="sb" id="sidebar">
+<div class="sh"><h2>CVSA NASI Part A</h2><p>Expanded Study Guide · April 2026</p></div>
+<div class="ns"><div class="nt">Overview</div>
+<a class="nl active" onclick="go('overview')">Course Overview</a>
+<a class="nl" onclick="go('levels')">Inspection Levels</a>
+<a class="nl" onclick="go('steps')">13-Step Procedure</a>
+<a class="nl" onclick="go('examhints')" style="color:#f85149;font-weight:700">🎯 INSTRUCTOR EXAM HINTS</a></div>
+<div class="ns"><div class="nt">Module 1 — Intro</div>
+<a class="nl" onclick="go('m1cmv')">CMV Definition §390.5</a>
+<a class="nl" onclick="go('m1com')">Interstate/Intrastate</a>
+<a class="nl" onclick="go('m1app')">Applicability §390.3</a>
+<a class="nl" onclick="go('m1farm')">🚜 Farm Vehicles (Tricky!)</a></div>
+<div class="ns"><div class="nt">Module 2 — Initial Contact</div>
+<a class="nl" onclick="go('m2con')">Greet/Interview Driver</a>
+<a class="nl" onclick="go('m2hm')">Hazardous Materials</a></div>
+<div class="ns"><div class="nt">Module 3 — Carrier ID</div>
+<a class="nl" onclick="go('m3id')">Identify the Carrier</a>
+<a class="nl" onclick="go('m3auth')">Operating Authority</a></div>
+<div class="ns"><div class="nt">Module 4 — CDL</div>
+<a class="nl" onclick="go('m4cdl')">CDL Classes A/B/C</a>
+<a class="nl" onclick="go('m4end')">Endorsements §383.93</a>
+<a class="nl" onclick="go('m4rest')">Restrictions & OOS</a></div>
+<div class="ns"><div class="nt">Module 5 — Driver Quals</div>
+<a class="nl" onclick="go('m5qual')">Qualifications §391.11</a>
+<a class="nl" onclick="go('m5med')">Medical/SPE</a>
+<a class="nl" onclick="go('m5ch')">Clearinghouse</a></div>
+<div class="ns"><div class="nt">Module 6 — HOS ★★★</div>
+<a class="nl" onclick="go('m6ov')">HOS Overview</a>
+<a class="nl" onclick="go('m6duty')">Duty Status Categories</a>
+<a class="nl" onclick="go('m6rules')">11/14/30-Min/60-70 Rules</a>
+<a class="nl" onclick="go('m6sb')">Sleeper Berth & Reset</a>
+<a class="nl" onclick="go('m6rods')">RODS Requirements</a>
+<a class="nl" onclick="go('m6eld')">ELD Requirements</a>
+<a class="nl" onclick="go('m6ex')">HOS Exemptions</a>
+<a class="nl" onclick="go('m6false')">False RODS & Tampering</a>
+<a class="nl" onclick="go('m6oos')">HOS Out-of-Service</a></div>
+<div class="ns"><div class="nt">Module 7 & 8</div>
+<a class="nl" onclick="go('m7rep')">Reports & Completing</a></div>
+<div class="ns"><div class="nt">OOSC Reference</div>
+<a class="nl" onclick="go('oosc')">🛑 OOS Criteria (Part I)</a>
+<a class="nl" onclick="go('ooscadmin')">🛑 OOS Administrative (Part IV)</a></div>
+<div class="ns"><div class="nt">Practice</div>
+<a class="nl" onclick="go('quiz')" style="color:var(--ac2)">📝 Practice Questions (50+)</a></div>
+</nav>
+
+<main class="mn" id="mc">
+
+<div class="mod active" id="overview">
+<div class="hero">
+<h1>CVSA Part A (Driver) — Expanded Study Guide</h1>
+<p class="sub">North American Standard Inspection Course · Level III (Driver/Credential) · April 2026 Edition</p>
+<div style="margin-top:.8rem">
+<span class="badge b-bl">40-Hour Course</span>
+<span class="badge b-gr">80% Passing Score</span>
+<span class="badge b-yl">32 Field Inspections</span>
+<span class="badge b-pr">Open Book Exam</span>
+</div>
+</div>
+
+<h3>Course Objective</h3>
+<p>Upon successful completion, students should be able to apply the appropriate Federal Motor Carrier Safety Regulations (FMCSR) and procedures to successfully conduct a <strong>Level III (driver) inspection</strong>.</p>
+<span class="src">Source: Participant Manual p. 0-2</span>
+
+<h3>Certification Requirements</h3>
+<div class="kp"><strong>80% passing grade</strong> on the exam. Must conduct <strong>32 inspections with a certified CVSA inspector</strong> within <strong>6 months</strong> of completing the course. Inspections must be documented by the trainee in the presence of the certified inspector. The trainee is NOT certified to complete inspections independently until all 32 are completed.</div>
+<span class="src">Source: Participant Manual p. 0-6; Operational Policy 4 (Toolbox p. 9-13)</span>
+
+<h3>Four Essential References for EVERY Inspection</h3>
+<p>1. <strong>Federal Acts and Regulations</strong> (49 CFR Parts 300-399 — your J.J. Keller Green Book)<br>
+2. <strong>North American Standard Out-of-Service Criteria (OOSC)</strong> — the "blue book"<br>
+3. <strong>Toolbox</strong> (Inspection Procedures, Operational Policies)<br>
+4. <strong>Inspection Bulletins</strong></p>
+<div class="wb">An inspector should ALWAYS verify if the driver is in violation by referencing the <strong>regulations FIRST</strong>, then determine if an out-of-service condition exists using the OOSC.</div>
+<span class="src">Source: Participant Manual p. 1-7</span>
+
+<h3>Rules of Construction — How to Read the Regulations</h3>
+<table class="it">
+<tr><th>Word</th><th>Meaning</th><th>Effect</th><th>Example</th></tr>
+<tr><td><strong>"Shall"</strong></td><td>Imperative</td><td>MUST do — mandatory</td><td>"A driver <em>shall</em> not operate..."</td></tr>
+<tr><td><strong>"Must"</strong></td><td>Imperative</td><td>MUST do — mandatory</td><td>"The carrier <em>must</em> maintain..."</td></tr>
+<tr><td><strong>"Should"</strong></td><td>Recommendatory</td><td>Ought to — suggested</td><td>"Inspector <em>should</em> verify..."</td></tr>
+<tr><td><strong>"May"</strong></td><td>Permissive</td><td>Could — optional/allowed</td><td>"A state <em>may</em> exempt..."</td></tr>
+</table>
+<span class="src">Source: Participant Manual p. 1-10</span>
+
+<div class="rb">
+<div class="rt">49 CFR Parts Covered in This Course — Green Book Page Map</div>
+<p><strong>Part 383</strong> — CDL Standards & Penalties → <strong>Green Book p. 297</strong><br>
+<strong>Part 390</strong> — General FMCSR / Definitions → <strong>Green Book p. 445</strong><br>
+<strong>Part 391</strong> — Qualifications of Drivers → <strong>Green Book p. 503</strong><br>
+<strong>Part 392</strong> — Driving of CMVs → <strong>Green Book p. 543</strong><br>
+<strong>Part 395</strong> — Hours of Service ★★★ → <strong>Green Book p. 615</strong><br>
+<strong>Part 396</strong> — Inspection, Repair & Maintenance → <strong>Green Book p. 683</strong></p>
+<div class="rl">🔗 <a href="https://www.fmcsa.dot.gov/regulations/search" target="_blank">FMCSA Regulations Search — fmcsa.dot.gov/regulations/search</a></div>
+</div>
+
+<div class="smr">
+<h4>📋 Module 0 Summary — Course Introduction</h4>
+<ul>
+<li>Course objective: conduct Level III (driver) inspections using FMCSR</li>
+<li>80% passing grade required; 32 inspections within 6 months with certified inspector</li>
+<li>Four references are essential: regulations, OOSC, toolbox, inspection bulletins</li>
+<li>"Shall" and "Must" = mandatory; "Should" = recommended; "May" = permissive</li>
+<li>FMCSA's primary mission: reduce crashes, injuries, and fatalities involving large trucks and buses</li>
+<li>CVSA is a nonprofit organization; the OOSC is updated annually</li>
+<li>Safety equipment must be worn for roadside inspections (agency policy applies)</li>
+</ul>
+</div>
+</div>
+
+<div class="mod" id="examhints">
+<h2 style="color:#f85149;border-bottom-color:#f85149">🎯 INSTRUCTOR EXAM HINTS — What They're Telling You Will Be on the Test</h2>
+<p style="color:var(--wn);font-weight:600">These are the specific points your instructors have been emphasizing. They know the exam. Pay attention to every single one.</p>
+
+<div style="background:rgba(248,81,73,.1);border:2px solid #f85149;border-radius:8px;padding:1.2rem;margin:1rem 0">
+<h3 style="color:#f85149;margin-top:0">★ CMV Must Be in INTERSTATE COMMERCE ★</h3>
+<p>The FMCSR (Parts 390-399) only applies to CMVs operating in <strong>interstate commerce</strong>. If it's purely intrastate, the federal regulations don't apply (state regulations may). However, Part 383 (CDL) applies to <strong>both interstate AND intrastate</strong>. This is a key distinction they test on.</p>
+<span class="src">§390.3(a) — Green Book p. 451</span>
+</div>
+
+<div style="background:rgba(248,81,73,.1);border:2px solid #f85149;border-radius:8px;padding:1.2rem;margin:1rem 0">
+<h3 style="color:#f85149;margin-top:0">★ Level III = DRIVER ONLY Inspection</h3>
+<p>This entire course is about the Level III inspection — <strong>driver/credential only</strong>. No vehicle inspection. No going under the vehicle. Mechanical equipment violations specific to Level I/II should NOT be on a Level III report. Traffic violations/infractions SHOULD be included.</p>
+<span class="src">Participant Manual p. 1-21; Operational Policy 5</span>
+</div>
+
+<div style="background:rgba(248,81,73,.1);border:2px solid #f85149;border-radius:8px;padding:1.2rem;margin:1rem 0">
+<h3 style="color:#f85149;margin-top:0">★ Safety Registration = USDOT Number (Same Thing)</h3>
+<p>The term "USDOT number" is used interchangeably with "safety registration" (§392.9b). This is <strong>different from operating authority</strong> (MC/FF/MX number). ALL CMVs in interstate commerce need a USDOT number. Operating authority is only needed when it's <strong>for-hire + interstate + non-exempt cargo</strong>.</p>
+<span class="src">§392.9b — Green Book p. 546; Participant Manual p. 3-3</span>
+</div>
+
+<div style="background:rgba(248,81,73,.1);border:2px solid #f85149;border-radius:8px;padding:1.2rem;margin:1rem 0">
+<h3 style="color:#f85149;margin-top:0">★ For-Hire vs. Private Carrier</h3>
+<p><strong>For-hire</strong> = moving cargo/passengers <strong>for someone else</strong> (getting paid to transport their stuff)<br>
+<strong>Private</strong> = moving <strong>your own stuff</strong> (company owns the cargo and the truck)<br>
+This distinction matters for operating authority. A private carrier moving their own goods interstate does NOT need operating authority — only a USDOT number.</p>
+<span class="src">§390.5 definitions — Green Book p. 466-467; Participant Manual p. 3-6</span>
+</div>
+
+<div style="background:rgba(248,81,73,.1);border:2px solid #f85149;border-radius:8px;padding:1.2rem;margin:1rem 0">
+<h3 style="color:#f85149;margin-top:0">★ Operating Authority = General Liability Insurance</h3>
+<p>Operating authority (§392.9a) is tied to <strong>proof of financial responsibility/general liability insurance</strong> (Part 387). A carrier must have proper insurance on file with FMCSA to get and keep operating authority. Verify via SAFER or Query Central. No operating authority or beyond scope = <strong>vehicle OOS</strong>.</p>
+<span class="src">§392.9a — Green Book p. 546; Part 387 — Green Book p. 415</span>
+</div>
+
+<div style="background:rgba(248,81,73,.1);border:2px solid #f85149;border-radius:8px;padding:1.2rem;margin:1rem 0">
+<h3 style="color:#f85149;margin-top:0">★ BAC = 0.04 for CMV Drivers</h3>
+<p>A CMV driver is considered <strong>under the influence</strong> at a blood alcohol concentration (BAC) of <strong>0.04</strong> — that's HALF the standard 0.08 limit. Under §392.5, no driver shall be on duty or operate a CMV while having a BAC of 0.04 or greater. If a driver has ANY detectable amount, the driver must be placed <strong>out of service for 24 hours</strong>.</p>
+<span class="src">§392.5(a) — Green Book p. 544; OOSC Part I, Section 2</span>
+</div>
+
+<div style="background:rgba(248,81,73,.1);border:2px solid #f85149;border-radius:8px;padding:1.2rem;margin:1rem 0">
+<h3 style="color:#f85149;margin-top:0">★ Federal Endorsements & Restrictions Do NOT Apply to Non-CDL Vehicles</h3>
+<p>If a driver is NOT required to have a CDL, then the driver is <strong>NOT required to hold endorsements</strong> under federal regulation. Restrictions on a CDL also only apply when a CDL is required. Example: a 25,000-lb truck with a 1,200-gallon non-HM tank → no CDL needed → no tank (N) endorsement required.</p>
+<span class="src">§383.93 — Participant Manual p. 4-8; Green Book p. 325</span>
+</div>
+
+<div style="background:rgba(248,81,73,.1);border:2px solid #f85149;border-radius:8px;padding:1.2rem;margin:1rem 0">
+<h3 style="color:#f85149;margin-top:0">★ Valid Mexican LFC = No Medical Card Needed</h3>
+<p>Mexican drivers with a valid <strong>Licencia Federal de Conductor (LFC)</strong> are assumed to be medically qualified. They do NOT need to produce a separate medical certificate. The valid LFC of the proper class includes proof of medical qualification.</p>
+<span class="src">Participant Manual p. 5-4; Inspection Bulletin 2021-04; OOSC Part I, Sec. 4 Note</span>
+</div>
+
+<div style="background:rgba(248,81,73,.1);border:2px solid #f85149;border-radius:8px;padding:1.2rem;margin:1rem 0">
+<h3 style="color:#f85149;margin-top:0">★ Medical Exam: National Registry Doctor ONLY — Every 24 Months</h3>
+<p>The medical examination must be performed by a medical examiner listed on the <strong>National Registry of Certified Medical Examiners</strong> (nationalregistry.fmcsa.dot.gov). Not just any doctor — it MUST be a registered examiner. The exam is valid for up to <strong>24 months</strong> (2 years). For CDL holders, the medical qualification is built into the CDL if submitted to the state — no need to carry the card. Non-CDL drivers MUST carry the certificate.</p>
+<span class="src">§391.41, §391.43, §391.45 — Green Book p. 517, 530; Participant Manual p. 5-4 to 5-5</span>
+</div>
+
+<div style="background:rgba(248,81,73,.1);border:2px solid #f85149;border-radius:8px;padding:1.2rem;margin:1rem 0">
+<h3 style="color:#f85149;margin-top:0">★ The Interview Purpose = Gather Data About Load/Trip AND Identify the Carrier</h3>
+<p>Step 4 (Interview the Driver) serves TWO critical purposes: (1) gather information about the <strong>trip and load BEFORE checking documentation</strong>, and (2) help <strong>identify the correct motor carrier</strong>. The driver interview is often the most important source of information for identifying the carrier. Ask: for whom are you driving, what is the load, where from/to, when did you start.</p>
+<span class="src">Participant Manual p. 2-5, 3-3; Toolbox p. 4</span>
+</div>
+
+<div style="background:rgba(248,81,73,.1);border:2px solid #f85149;border-radius:8px;padding:1.2rem;margin:1rem 0">
+<h3 style="color:#f85149;margin-top:0">★ 150 Air-Miles — Farm Vehicle Radius (§390.5T)</h3>
+<p>The 150 air-mile radius appears in MULTIPLE places and is a favorite test topic:<br>
+• <strong>Farm vehicle driver</strong> definition: within 150 air-miles of the farm (§390.5)<br>
+• <strong>Covered farm vehicle >26,001 lbs</strong>: exempt within state or 150 air-miles of farm (§390.39)<br>
+• <strong>Short-haul exemption</strong>: within 150 air-miles of work-reporting location (§395.1(e)(1)&(e)(2))<br>
+• <strong>Agricultural HOS exemption</strong>: within 150 air-miles of source of commodity (§395.1(k))<br>
+"Air-miles" means <strong>straight line distance (as the crow flies)</strong>, NOT road miles. Using the reporting location as center point, draw a circle with 150-mile radius.</p>
+<span class="src">§390.5, §390.39, §395.1(e), §395.1(k) — Participant Manual p. 1-20, 6-69, 6-73</span>
+</div>
+
+<div style="background:rgba(248,81,73,.1);border:2px solid #f85149;border-radius:8px;padding:1.2rem;margin:1rem 0">
+<h3 style="color:#f85149;margin-top:0">★ RODS = Record of Duty Status</h3>
+<p>Know the acronym cold. Every driver must maintain a RODS each day unless they qualify for an exemption. RODS can be: paper logbook, logging software app, or <strong>ELD (Electronic Logging Device)</strong>. ELDs are now required unless the driver meets a specific exception. The driver must produce RODS for the <strong>current trip + preceding 7 days</strong> at roadside. No RODS when required = <strong>OOS for 10 consecutive hours</strong> (property-carrying).</p>
+<span class="src">§395.8 — Green Book p. 629; OOSC Part I, Section 9(4); Participant Manual p. 6-58</span>
+</div>
+</div>
+
+<div class="mod" id="levels">
+<h2>CVSA Inspection Levels</h2>
+<p>To standardize safety inspections across North America, CVSA recommends procedures for each level. All levels are outlined in <strong>Operational Policy 5</strong> (Toolbox p. 35-52).</p>
+<table class="it">
+<tr><th>Level</th><th>Title</th><th>Scope</th><th>Key Notes</th></tr>
+<tr><td><strong>I</strong></td><td>NAS Inspection</td><td>ALL driver docs + COMPLETE vehicle (under vehicle)</td><td>Full inspection; CVSA decal if passes</td></tr>
+<tr><td><strong>II</strong></td><td>Walkaround</td><td>Driver docs + vehicle but NOT under vehicle</td><td>If >20% brakes can't be inspected → becomes Level II</td></tr>
+<tr><td style="background:rgba(88,166,255,.15)"><strong>III</strong></td><td style="background:rgba(88,166,255,.15)"><strong>Driver/Credential</strong></td><td style="background:rgba(88,166,255,.15)"><strong>Driver documentation ONLY</strong></td><td style="background:rgba(88,166,255,.15)"><strong>THIS IS WHAT THIS COURSE TEACHES</strong></td></tr>
+<tr><td>IV</td><td>Special</td><td>Any specific aspect</td><td>Usually for data-gathering/studies</td></tr>
+<tr><td>V</td><td>Vehicle-Only</td><td>Vehicle items without driver present</td><td>Can be at any location</td></tr>
+<tr><td>VI</td><td>Radioactive</td><td>HRCQ/Transuranic waste</td><td>Route-controlled; 90% pass score for certification</td></tr>
+<tr><td>VII</td><td>Jurisdictional</td><td>Does not meet other levels</td><td><strong>NOT uploaded to SafetyNet</strong>; no CVSA decal</td></tr>
+<tr><td>VIII</td><td>Electronic</td><td>Credentials inspected electronically while in motion</td><td>No direct interaction with officer</td></tr>
+</table>
+<span class="src">Source: Participant Manual p. 1-21; Operational Policy 5 (Toolbox p. 35-38)</span>
+
+<div class="wb">Level VII inspections are NOT uploaded to SafetyNet and no CVSA decal is issued.</div>
+<div class="wb">Mechanical equipment violations specific to Level I/II should NOT be included in a Level III. Traffic violations/infractions SHOULD be included on Level III.</div>
+
+<div class="kp">Part A (Driver) course teaches Level III. Combined with Part B (Vehicle), you can perform Level I, II, or V.</div>
+</div>
+
+<div class="mod" id="steps">
+<h2>13-Step Level III Inspection Procedure</h2>
+<p>Following this uniform procedure ensures important steps are not omitted. This is the CVSA-recommended procedure.</p>
+
+<table class="it">
+<tr><th>Step</th><th>Task</th><th>Key Actions & Regulations</th></tr>
+<tr><td>1</td><td><strong>Choose inspection site</strong></td><td>Paved, level, away from traffic, visible to oncoming traffic. Avoid hills, curves, soft shoulders, construction. Select a site where a vehicle can safely be placed OOS.</td></tr>
+<tr><td>2</td><td><strong>Approach the vehicle</strong></td><td>Observe driver; approach upwind; check for HazMat placards/markings; note vehicle condition, leaks, alt-fuel; be alert for "Inhalation Hazard" markings.</td></tr>
+<tr><td>3</td><td><strong>Greet & prepare driver</strong></td><td>ID yourself. English proficiency §391.11(b)(2). Explain procedure. Engine off. Seatbelt §392.16. Observe for illness/fatigue §392.3. Check for drugs §392.4, alcohol §392.5. Unauthorized passengers §392.60. Radar detector §392.71. Texting §392.80. Handheld phone §392.82. Look for human trafficking signs.</td></tr>
+<tr><td>4</td><td><strong>Interview the driver</strong></td><td>Gather info on trip/load BEFORE checking docs. Who, what, where, when, how, why. Know the territory. Ask about co-driver. Interview continues throughout entire inspection.</td></tr>
+<tr><td>5</td><td><strong>Collect documents</strong></td><td>CDL, medical cert/SPE (if applicable), RODS, DVIR, periodic inspection docs, shipping papers, registration, insurance, lease, receipts. Most docs can be electronic (except Part 383 and HM shipping papers).</td></tr>
+<tr><td>6</td><td><strong>Check for HazMat</strong></td><td>Check shipping papers, placards, labels. Use ERG. ANY leak/spill = cease inspection, isolate vehicle, notify carrier. Must be HM certified to enforce HM violations.</td></tr>
+<tr><td>7</td><td><strong>Identify the carrier</strong></td><td>NEVER use one source. Use: markings §390.21, USDOT# §392.9b, shipping docs, lease, insurance, RODS, fuel permits, driver interview. Check SAFER/Query Central.</td></tr>
+<tr><td>8</td><td><strong>Examine driver's license</strong></td><td>Proper class, endorsements, restrictions. Check expiration, birth date (21+ for interstate). Check status via CDLIS. Verify NOT in Clearinghouse prohibited status. Check for multiple licenses.</td></tr>
+<tr><td>9</td><td><strong>Check medical docs</strong></td><td>Med cert §391.41 or SPE §391.49 if applicable. CDL drivers: built into CDL if submitted to state. Non-CDL: must carry. Check expiration, corrective lens/hearing aid requirements. Verify on National Registry.</td></tr>
+<tr><td>10</td><td><strong>Check RODS</strong></td><td>Verify HOS compliance (11/14/30-min/60-70). Check exemption eligibility. Verify ELD registration. Transfer eRODS file. Check for false RODS using supporting docs. Check form and manner.</td></tr>
+<tr><td>11</td><td><strong>Review DVIR (if applicable)</strong></td><td>§396.11/§392.7 — verify defects repaired. No U.S. requirement to carry proof of DVIR.</td></tr>
+<tr><td>12</td><td><strong>Review periodic inspection</strong></td><td>§396.17 — every 12 months. Must have copy of report OR sticker/other documentation on vehicle.</td></tr>
+<tr><td>13</td><td><strong>Complete paperwork</strong></td><td>Document ALL violations. Complete report WHETHER OR NOT violations found. Explain violations to driver. Return documents. Take enforcement/OOS action. Advise driver when they may drive again.</td></tr>
+</table>
+<span class="src">Source: Participant Manual p. 1-22 to 1-24; Level III Inspection Procedure Revised June 2025 (Toolbox p. 3-8)</span>
+</div>
+
+<div class="mod" id="m1cmv">
+<h2>Module 1: CMV Definition — §390.5</h2>
+<p>Before initiating a safety inspection, you MUST determine whether the vehicle meets the definition of a CMV. This is the foundation of everything.</p>
+
+<div class="rb">
+<div class="rt">§ 390.5 — Commercial Motor Vehicle (Green Book p. 462)</div>
+<p>A CMV is any self-propelled or towed motor vehicle used on a highway in <strong>interstate commerce</strong> to transport passengers or property when the vehicle meets <strong>ONE or more</strong> of these criteria:</p>
+<p>1. Has a GVWR/GCWR or GVW/GCW of <strong>10,001 lbs (4,536 kg) or more</strong>, whichever is greater<br>
+2. Is designed or used to transport <strong>more than 8 passengers (including the driver) for compensation</strong><br>
+3. Is designed or used to transport <strong>more than 15 passengers (including the driver) not for compensation</strong><br>
+4. Is used to transport <strong>hazardous materials requiring placarding</strong> under 49 CFR Subtitle B, Chapter I, Subchapter C</p>
+<div class="rl">🔗 <a href="https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-390/subpart-A/section-390.5" target="_blank">eCFR — 49 CFR § 390.5</a></div>
+</div>
+
+<h3>Weight Definitions — These Are Constantly Tested</h3>
+<table class="it">
+<tr><th>Term</th><th>Definition</th><th>Key Point</th></tr>
+<tr><td><strong>GVWR</strong></td><td>Value specified by the <strong>manufacturer</strong> as the loaded weight of a single vehicle</td><td>Found on FMVSS label (door jamb)</td></tr>
+<tr><td><strong>GCWR</strong></td><td>The <strong>greater</strong> of: (a) manufacturer's value on FMVSS label, OR (b) sum of GVWRs/GVWs of power unit + towed unit(s) producing highest value</td><td>GCWR of power unit NOT used when not towing</td></tr>
+<tr><td><strong>GVW / GCW</strong></td><td>The <strong>actual weight</strong> of the vehicle at the time of inspection</td><td>Vehicle must be <strong>weighed by inspector</strong></td></tr>
+</table>
+<span class="src">Source: Participant Manual p. 1-12</span>
+
+<div class="wb">GCWR of the power unit will <strong>NOT</strong> be used to define a CMV when the power unit is <strong>not towing</strong> another vehicle. This comes up on the test.</div>
+
+<div class="kp">Remember: "whichever is greater" — if GVWR says 9,000 lbs but GVW (actual) is 10,500 lbs, it IS a CMV because 10,500 > 10,001.</div>
+
+<h3>CDL Definition is DIFFERENT — §383.5 (Green Book p. 301)</h3>
+<p>Part 383 uses a separate CMV definition for CDL purposes. This is critical — a vehicle can be a CMV under §390.5 but NOT require a CDL under §383.5.</p>
+<table class="it">
+<tr><th>Group</th><th>§383.5 CDL Threshold</th><th>CDL Class</th></tr>
+<tr><td><strong>A</strong></td><td>GCWR/GCW 26,001+ lbs <strong>WITH</strong> towed unit GVWR/GVW <strong>>10,000 lbs</strong></td><td>Class A</td></tr>
+<tr><td><strong>B</strong></td><td>GVWR/GVW 26,001+ lbs (single vehicle, or towing ≤10,000)</td><td>Class B</td></tr>
+<tr><td><strong>C</strong></td><td>Designed for <strong>16+ passengers (incl driver)</strong> OR requires <strong>HazMat placards</strong> (any weight)</td><td>Class C</td></tr>
+</table>
+<span class="src">Source: Participant Manual p. 4-4; Green Book p. 301-302</span>
+
+<h3>Driveaway/Towaway Operations — §390.5 (Green Book p. 463)</h3>
+<p>A driveaway/towaway operation is when the <strong>motor vehicle IS the commodity</strong> being transported, and the vehicle is <strong>empty/unladen</strong>. One or more sets of wheels must be on the roadway during transportation.</p>
+<p>These operations are <strong>exempt</strong> from certain regulations:</p>
+<p>• §396.15(a) — Inspection Reports<br>• §393.95(a) — Fire Extinguisher<br>• §393.42(b)(2) — Partial Exception from Brake Requirements<br>• ELD requirement — paper RODS allowed</p>
+<span class="src">Source: Participant Manual p. 1-13</span>
+
+<div class="smr">
+<h4>📋 Module 1 Summary — Introduction to the Inspection</h4>
+<ul>
+<li>Apply federal regulation only as applicable</li>
+<li>Determine whether a vehicle is a CMV under federal regulations BEFORE carrying out inspections</li>
+<li>Not all trucks are commercial motor vehicles</li>
+<li>CMVs are found in a variety of shapes and sizes</li>
+<li>Driveaway/towaway operations may be exempt from certain regulations</li>
+<li>Select a safe location to perform the inspection</li>
+<li>Approach the vehicle safely, being aware of everything going on around you</li>
+</ul>
+</div>
+</div>
+
+<div class="mod" id="m1com">
+<h2>Interstate vs. Intrastate Commerce — §390.5</h2>
+<div class="rb">
+<div class="rt">§ 390.5 — Interstate Commerce (Green Book p. 465)</div>
+<p>Trade, traffic or transportation in the U.S. that is <strong>between</strong>:<br>
+• A place in <strong>one state</strong> and a place in <strong>another state</strong> (including outside U.S.)<br>
+• <strong>Two places in a state</strong> through another state (or through a place outside U.S.)<br>
+• <strong>Two places in a state</strong> as part of transportation originating or terminating outside the state or U.S.</p>
+</div>
+
+<div class="kp">The <strong>intention existing at the time the movement starts</strong> determines if the shipment is interstate or intrastate, provided it continues. (§390.3 Interpretations Q6 & Q13)</div>
+
+<p><strong>Intrastate Commerce:</strong> Trade, traffic or transportation exclusively <strong>within one state</strong>.</p>
+
+<h4>Tricky Scenarios from the Manual (p. 1-14)</h4>
+<p>• Household goods to local warehouse with subsequent out-of-state movement = <strong>Interstate</strong> (intent at start)<br>
+• Pipeline terminal to same state location = <strong>Intrastate</strong> (stays within state)<br>
+• Charter bus deadheads Maryland → Virginia to pick up group in Virginia for Virginia trip = <strong>Interstate</strong> (crossed state lines as part of the trip)<br>
+• Intermodal container with foreign freight: Atlanta, GA → Savannah, GA → Europe = <strong>Interstate</strong> (part of international movement)</p>
+<span class="src">Source: Participant Manual p. 1-13 to 1-14</span>
+</div>
+
+<div class="mod" id="m1app">
+<h2>Applicability & Exemptions — §390.3 (Green Book p. 451)</h2>
+<div class="rb">
+<div class="rt">§ 390.3 — General Applicability</div>
+<p>The rules apply to all employers, employees, and CMVs that transport property or passengers in <strong>interstate commerce</strong>.<br>
+CDL rules in <strong>Part 383 apply to interstate AND intrastate commerce</strong>.<br>
+Every employer SHALL be knowledgeable about and comply with all applicable regulations.<br>
+Every driver and employee SHALL be instructed regarding and comply with all applicable regulations. (§390.3T(e))</p>
+</div>
+
+<h3>Eight Exceptions Under §390.3T(f) (Green Book p. 452-454)</h3>
+<p>Even if a vehicle meets the CMV definition under §390.5, these operations are <strong>exempt from most FMCSR</strong>:</p>
+<table class="it">
+<tr><th>#</th><th>Exception</th><th>Key Detail</th></tr>
+<tr><td>1</td><td>School bus operation</td><td>As defined; separate rules apply</td></tr>
+<tr><td>2</td><td>Transportation by government/government entity</td><td>Federal, state, local</td></tr>
+<tr><td>3</td><td>Personal property</td><td>Not commercial purpose</td></tr>
+<tr><td>4</td><td>Human corpses/sick and injured</td><td>Emergency transport</td></tr>
+<tr><td>5</td><td>Emergency vehicles</td><td>Fire trucks, rescue vehicles, etc.</td></tr>
+<tr><td>6</td><td>9-to-15 passenger vehicles (not for compensation)</td><td>Subject to limited sections only (see below)</td></tr>
+<tr><td>7</td><td>Propane heating fuel/pipeline emergencies</td><td>Seasonal heating</td></tr>
+<tr><td>8</td><td>Pipeline welding truck</td><td>§390.38(b)</td></tr>
+</table>
+
+<div class="ob">These exceptions do <strong>NOT</strong> apply to Part 383 (CDL). Even if a vehicle is exempt from the FMCSR, CDL requirements may still apply if the vehicle meets the §383.5 definition.</div>
+
+<h4>9-15 Passenger Vehicles (Not for Comp., Not Otherwise a CMV)</h4>
+<p>Subject to ONLY these sections: §390.15 (Assist in Investigations), §390.19T (USDOT Registration), §390.21T(a)&(b)(2) (Marking), §391.15(e)&(f) (Disqualifications), §392.80 (Texting), §392.82 (Handheld Phone).</p>
+
+<h4>Emergency Declarations — §390.23</h4>
+<p>During emergencies, drivers and carriers may be exempt from parts of the FMCSR. Check CVSA's website for current declarations.</p>
+<span class="src">Source: Participant Manual p. 1-19 to 1-20</span>
+</div>
+
+<div class="mod" id="m1farm">
+<h2>🚜 Farm Vehicles — The Tricky Questions</h2>
+<p>Farm vehicle questions are designed to trip you up because there are <strong>multiple overlapping exemptions</strong> with different criteria. Pay close attention to the differences.</p>
+
+<h3>1. Covered Farm Vehicle (CFV) — §390.5 / §390.39 (Green Book p. 463, 478)</h3>
+<p>A CFV must meet <strong>ALL</strong> of the following:</p>
+<div class="fb">
+• A <strong>straight truck or articulated vehicle</strong><br>
+• <strong>Registered</strong> in a state with a license plate or designation identifying it as a farm vehicle<br>
+• Operated by the <strong>owner/operator of a farm or ranch, or employee/family member</strong><br>
+• Transports <strong>agricultural commodities, livestock, machinery, or supplies</strong> to or from a farm/ranch<br>
+• <strong>NOT for hire</strong>
+</div>
+
+<h4>CFV Exemptions (§390.39)</h4>
+<table class="it">
+<tr><th>Weight</th><th>Exempt From</th><th>Where Exempt</th></tr>
+<tr><td><strong>≤26,001 lbs</strong> (GVW/GVWR)</td><td>Parts 382, 383, 391 (Subpart E only), 395, 396</td><td><strong>Anywhere in the U.S.</strong></td></tr>
+<tr><td><strong>>26,001 lbs</strong></td><td>Same parts</td><td><strong>Within state of registration OR within 150 air-miles of farm</strong> (interstate)</td></tr>
+</table>
+
+<div class="wb">A CFV over 26,001 lbs operating MORE than 150 air-miles from the farm in another state is <strong>NOT exempt</strong> and must comply with all applicable FMCSR.</div>
+
+<h3>2. Farm Vehicle Driver — §390.5 (Green Book p. 464)</h3>
+<p>Different from a CFV. A farm vehicle driver drives only a CMV that is:</p>
+<div class="fb">
+• <strong>Controlled and operated by a farmer</strong> as a private motor carrier of property<br>
+• Used to transport <strong>agricultural products OR farm machinery/supplies</strong> to/from a farm<br>
+• <strong>NOT</strong> for-hire<br>
+• <strong>NOT</strong> carrying HazMat requiring placards<br>
+• Used <strong>within 150 air-miles of the farmer's farm</strong>
+</div>
+
+<h3>3. Farm Vehicle Driver Exceptions from Part 391 — §391.2 (Green Book p. 503)</h3>
+<table class="it">
+<tr><th>Type</th><th>Exempt From</th><th>Conditions</th></tr>
+<tr><td>Farm vehicle driver (NON-articulated CMV)</td><td>Most of Part 391</td><td>Within 150 air-miles of farm</td></tr>
+<tr><td>Farm vehicle driver (ARTICULATED CMV)</td><td>Parts of §391.11(b), all of Subparts C, D, F</td><td>Must be <strong>18+ years old</strong>, medically qualified, English proficient, properly trained</td></tr>
+<tr><td>Farm custom operation</td><td>Some Part 391 requirements</td><td>Custom harvesting, etc.</td></tr>
+<tr><td>Apiarian (bees) industry</td><td>Some Part 391 requirements</td><td>Bee transportation</td></tr>
+</table>
+
+<div class="wb">A farm vehicle driver of an <strong>articulated</strong> CMV (tractor-trailer) MUST be at least <strong>18 years old</strong> and medically qualified. Non-articulated farm truck drivers have different rules.</div>
+
+<h3>4. Agricultural HOS Exemptions — §395.1(k) (Green Book p. 618)</h3>
+<div class="fb">
+<strong>Agricultural Commodities</strong> (non-processed food, feed, fiber, or livestock — §395.2):<br>
+All time spent <strong>within 150 air-miles of the source</strong> of the commodity is exempt from <strong>ALL aspects of HOS</strong> (both the rules AND RODS). None of the time will be included in HOS calculations if the driver later goes outside the radius.<br><br>
+<strong>Transport of livestock, bees, and insects</strong> is also exempt within 150 air-miles of the <strong>final destination</strong>. (§395.1(k)(4))<br><br>
+<strong>Farm Supplies</strong> (products directly related to growing/harvesting — §395.2):<br>
+All time spent transporting farm supplies from wholesale/retail distribution points to a farm within 150 air-miles of the distribution point = <strong>off-duty time</strong> for HOS purposes. Can be used to satisfy off-duty requirements.
+</div>
+
+<h3>5. Covered Farm Vehicle HOS Exemption — §395.1(s) (Green Book p. 618)</h3>
+<p>HOS rules do NOT apply to drivers of CFVs as defined in §390.5. Same weight/distance rules as §390.39.</p>
+
+<h3>⚠️ Common Test Traps with Farm Vehicles</h3>
+<div class="wb">
+<strong>Trap 1:</strong> "Does a farm vehicle driver need a CDL?" — A CFV ≤26,001 lbs is exempt from Part 383 CDL. But if the vehicle meets the §383.5 definition and is NOT a CFV, the driver needs a CDL.<br><br>
+<strong>Trap 2:</strong> "A farmer's truck is 40,000 lbs operating 140 miles from the farm interstate. Is the driver required to be qualified?" — YES. The truck is a CMV and the driver is a farm vehicle driver of an articulated or heavy CMV operating within 150 air-miles, but Part 391 qualification rules still have specific requirements.<br><br>
+<strong>Trap 3:</strong> "Does a non-CDL farm vehicle driver within 100 miles need a medical certificate?" — For a NON-articulated farm truck, NO. The driver is exempt from most of Part 391. But for an articulated farm vehicle, the driver MUST be medically qualified.<br><br>
+<strong>Trap 4:</strong> Don't confuse CFV (§390.5/§390.39) exemptions with the §390.3T(f) exceptions. They're separate. A CFV has specific registration and use requirements. The §390.3T(f) farm-related exceptions are broader but apply differently.
+</div>
+<span class="src">Source: Participant Manual p. 1-20, 5-7, 6-73; Green Book p. 463-464, 478, 503, 618</span>
+</div>
+
+<div class="mod" id="m2con">
+<h2>Module 2: Greet & Interview the Driver</h2>
+<h3>Step 3: Greet and Prepare the Driver</h3>
+<p>The initial contact <strong>sets the tone for the entire inspection</strong>. Be friendly, courteous, and professional.</p>
+
+<table class="it">
+<tr><th>Check Item</th><th>Regulation</th><th>Green Book Page</th><th>OOS?</th></tr>
+<tr><td>English proficiency</td><td>§391.11(b)(2)</td><td>p. 504</td><td>No (but document)</td></tr>
+<tr><td>Local law violations</td><td>§392.2</td><td>p. 543</td><td>No</td></tr>
+<tr><td>Illness/fatigue/impairment</td><td>§392.3</td><td>p. 543</td><td>Yes — OOSC Part I, Sec. 1</td></tr>
+<tr><td>Controlled substances</td><td>§392.4</td><td>p. 543</td><td>Yes — OOSC Part I, Sec. 2</td></tr>
+<tr><td>Alcohol</td><td>§392.5</td><td>p. 544</td><td>Yes — OOSC Part I, Sec. 2 — <strong>BAC 0.04 = under influence; ANY detectable = 24-hr OOS</strong></td></tr>
+<tr><td>Seatbelt usage/condition</td><td>§392.16</td><td>p. 547</td><td>No</td></tr>
+<tr><td>Unauthorized passengers</td><td>§392.60</td><td>p. 549</td><td>No (driver doesn't need proof of auth.)</td></tr>
+<tr><td>Radar detector</td><td>§392.71 (def: §390.5T)</td><td>p. 550</td><td>No</td></tr>
+<tr><td>Texting while driving</td><td>§392.80 (def: §390.5T)</td><td>p. 550</td><td>No (but disqualification §383.51(c))</td></tr>
+<tr><td>Handheld mobile phone</td><td>§392.82 (def: §390.5T)</td><td>p. 550</td><td>No (but disqualification §383.51(c))</td></tr>
+</table>
+<span class="src">Source: Participant Manual p. 2-2; OOSC Part I</span>
+
+<h3>Step 4: Interview the Driver</h3>
+<p>Objective: gather information about the <strong>trip and load BEFORE checking documentation</strong>. The interview continues throughout the entire inspection.</p>
+<p><strong>Key questions:</strong> For whom are you driving? What is the load? Where coming from/going? When did you start work? Any problems, layovers, breakdowns, bad weather? Where did you spend last night? Any prior inspections?</p>
+
+<div class="wb">Interviewers may NOT force testimony or admissions from interviewees. The prohibition on duress applies to ALL enforcement personnel and includes mental/physical discomfort, threats, and promises.</div>
+
+<h3>Human Trafficking Awareness</h3>
+<p>Exploitation through force, fraud, or coercion for commercial sex or forced labor. Any minor in commercial sex is automatically a victim. Smuggling = crime against a border; trafficking = crime against a person. Report via TAT (Truckers Against Trafficking).</p>
+
+<div class="smr">
+<h4>📋 Module 2 Summary — Initial Contact</h4>
+<ul>
+<li>The initial contact with the driver sets the tone for the entire inspection — be friendly and courteous while paying careful attention</li>
+<li>The objective of the driver interview is to gather info about the trip and load BEFORE checking documentation</li>
+<li>After initial contact and interview, collect driver documentation</li>
+<li>Ensure there are no signs of human trafficking activity</li>
+<li>With the possibility of HazMat on board, safety precautions must be followed throughout EVERY inspection</li>
+<li>Shipping documents will identify hazardous goods on board</li>
+<li>Placards and labels communicate the hazards of HazMat on the transport vehicle</li>
+</ul>
+</div>
+</div>
+
+<div class="mod" id="m2hm">
+<h2>Hazardous Materials — Detailed Reference</h2>
+<p>This section is about what a <strong>Level III inspector needs to know</strong> about HazMat. You are NOT being certified as a HazMat inspector — but you need to recognize HazMat, understand the risks, and determine CDL requirements.</p>
+
+<div class="wb">You must be <strong>HM certified</strong> to enforce and document HazMat violations. As a Level III inspector, you check for HazMat presence to protect yourself and determine CDL requirements.</div>
+
+<h3>What IS a Hazardous Material? — §171.8</h3>
+<p>A substance or material capable of posing an <strong>unreasonable risk to health, safety, and property</strong> when transported in commerce, and designated as hazardous under 49 U.S.C. 5103. Includes hazardous substances, hazardous wastes, marine pollutants, elevated temperature materials, and materials in the Hazardous Materials Table (§172.101).</p>
+
+<h3>Nine Classes of Hazardous Materials — §172.101 Table</h3>
+<table class="it">
+<tr><th>Class</th><th>Name</th><th>Divisions</th><th>Examples</th><th>Placard Color</th></tr>
+<tr><td><strong>1</strong></td><td>Explosives</td><td>1.1 Mass explosion<br>1.2 Projection hazard<br>1.3 Fire/minor blast<br>1.4 Minor explosion<br>1.5 Insensitive<br>1.6 Extremely insensitive</td><td>Dynamite, TNT, fireworks, ammunition, flares</td><td>Orange/Black</td></tr>
+<tr><td><strong>2</strong></td><td>Gases</td><td>2.1 Flammable gas<br>2.2 Non-flammable/non-toxic<br>2.3 Toxic gas</td><td>Propane (2.1), oxygen/nitrogen (2.2), chlorine (2.3)</td><td>Red (2.1), Green (2.2), White (2.3)</td></tr>
+<tr><td><strong>3</strong></td><td>Flammable & Combustible Liquids</td><td>—</td><td>Gasoline, diesel, acetone, alcohol</td><td>Red/White</td></tr>
+<tr><td><strong>4</strong></td><td>Flammable Solids</td><td>4.1 Flammable solid<br>4.2 Spontaneous combustion<br>4.3 Dangerous when wet</td><td>Matches (4.1), white phosphorus (4.2), sodium (4.3)</td><td>Red/White stripes (4.1), Red/White (4.2), Blue/White (4.3)</td></tr>
+<tr><td><strong>5</strong></td><td>Oxidizers & Organic Peroxides</td><td>5.1 Oxidizer<br>5.2 Organic peroxide</td><td>Ammonium nitrate (5.1), benzoyl peroxide (5.2)</td><td>Yellow (5.1), Red/Yellow (5.2)</td></tr>
+<tr><td><strong>6</strong></td><td>Toxic & Infectious</td><td>6.1 Poison/Toxic<br>6.2 Infectious substance</td><td>Pesticides, cyanide (6.1), medical waste/cultures (6.2)</td><td>White/Black (6.1)</td></tr>
+<tr><td><strong>7</strong></td><td>Radioactive</td><td>—</td><td>Uranium, medical isotopes, X-ray equipment</td><td>White/Yellow</td></tr>
+<tr><td><strong>8</strong></td><td>Corrosives</td><td>—</td><td>Sulfuric acid, battery acid, sodium hydroxide</td><td>White/Black</td></tr>
+<tr><td><strong>9</strong></td><td>Miscellaneous</td><td>—</td><td>Dry ice, lithium batteries, asbestos, air bags</td><td>White/Black stripes</td></tr>
+</table>
+<span class="src">Source: Participant Manual p. 2-9 to 2-10; §172.101</span>
+
+<h3>Placard Tables — §172.504 — KNOW THIS CHART</h3>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1rem 0">
+<div style="background:rgba(248,81,73,.08);border:2px solid rgba(248,81,73,.3);border-radius:8px;padding:1rem">
+<h4 style="color:#f85149;margin-top:0">TABLE 1 — Placard for ANY AMOUNT</h4>
+<p style="font-size:.88rem">These are the most dangerous — placard required even for 1 pound:</p>
+<table class="it" style="font-size:.82rem">
+<tr><th>Class/Division</th><th>Hazard</th></tr>
+<tr><td><strong>1.1</strong></td><td>Explosives — mass explosion</td></tr>
+<tr><td><strong>1.2</strong></td><td>Explosives — projection hazard</td></tr>
+<tr><td><strong>1.3</strong></td><td>Explosives — fire/minor blast</td></tr>
+<tr><td><strong>2.3</strong></td><td>Toxic gas (Poison Gas)</td></tr>
+<tr><td><strong>4.3</strong></td><td>Dangerous when wet</td></tr>
+<tr><td><strong>6.1 (PIH)</strong></td><td>Poison Inhalation Hazard ONLY</td></tr>
+<tr><td><strong>7 (Yellow III)</strong></td><td>Radioactive Yellow III label</td></tr>
+</table>
+<p style="font-size:.8rem;color:var(--wn);margin-top:.5rem">⚡ Memory trick: <strong>"1-2-3, 2.3, 4.3, PIH, Rad III"</strong> — the most lethal stuff gets placarded at ANY amount</p>
+</div>
+
+<div style="background:rgba(88,166,255,.08);border:2px solid rgba(88,166,255,.3);border-radius:8px;padding:1rem">
+<h4 style="color:var(--ac);margin-top:0">TABLE 2 — Placard at 1,001 lbs+ Aggregate</h4>
+<p style="font-size:.88rem">Requires <strong>1,001 lbs or more aggregate gross weight</strong>:</p>
+<table class="it" style="font-size:.82rem">
+<tr><th>Class/Division</th><th>Hazard</th></tr>
+<tr><td><strong>1.4</strong></td><td>Explosives — minor explosion</td></tr>
+<tr><td><strong>1.5</strong></td><td>Explosives — very insensitive</td></tr>
+<tr><td><strong>1.6</strong></td><td>Explosives — extremely insensitive</td></tr>
+<tr><td><strong>2.1</strong></td><td>Flammable gas</td></tr>
+<tr><td><strong>2.2</strong></td><td>Non-flammable gas</td></tr>
+<tr><td><strong>3</strong></td><td>Flammable liquid</td></tr>
+<tr><td><strong>4.1</strong></td><td>Flammable solid</td></tr>
+<tr><td><strong>4.2</strong></td><td>Spontaneous combustion</td></tr>
+<tr><td><strong>5.1</strong></td><td>Oxidizer</td></tr>
+<tr><td><strong>5.2</strong></td><td>Organic peroxide</td></tr>
+<tr><td><strong>6.1 (Poison)</strong></td><td>Poison (NOT inhalation hazard)</td></tr>
+<tr><td><strong>8</strong></td><td>Corrosive</td></tr>
+<tr><td><strong>9</strong></td><td>Miscellaneous</td></tr>
+</table>
+</div>
+</div>
+
+<div class="kp"><strong>Class 9</strong> placard is <strong>NOT required</strong> for U.S. domestic transportation (§172.504(f)(9)). No placards required for <strong>6.2 Infectious Substances</strong>.</div>
+
+<h3>The "DANGEROUS" Placard — Mixed Loads</h3>
+<p>Instead of using multiple different Table 2 placards, the <strong>"DANGEROUS"</strong> placard may be used when a vehicle has non-bulk packages with <strong>two or more categories</strong> of Table 2 materials.</p>
+<div class="wb"><strong>EXCEPTION:</strong> If <strong>2,205 lbs or more</strong> (aggregate gross weight) of ONE category of material from one loading facility → that specific Table 2 placard MUST be used for that category. You can't hide it under "DANGEROUS."</div>
+
+<h3>Placard Locations on the Vehicle</h3>
+<table class="it">
+<tr><th>Location</th><th>Requirement</th></tr>
+<tr><td>Front of truck-tractor</td><td>1 placard (or front of cargo unit if no tractor)</td></tr>
+<tr><td>Both sides of cargo unit</td><td>1 placard each side = 2 placards</td></tr>
+<tr><td>Rear of cargo unit</td><td>1 placard</td></tr>
+<tr><td><strong>TOTAL MINIMUM</strong></td><td><strong>4 placards</strong></td></tr>
+</table>
+
+<h3>Shipping Papers — §172.201</h3>
+<p>The shipping description must be in this <strong>EXACT order</strong>:</p>
+<div style="background:var(--sf2);border:2px solid var(--ac);border-radius:8px;padding:1rem;margin:1rem 0;text-align:center">
+<p style="font-size:1.1rem;font-weight:700;color:var(--ac);margin:0">UN Number → Proper Shipping Name → Hazard Class → Packing Group → Total Quantity</p>
+<p style="font-size:.8rem;color:var(--tx2);margin:.3rem 0 0">Memory: <strong>"UN-Name-Class-Pack-Qty"</strong></p>
+</div>
+
+<p>HazMat on shipping papers must be identified by one of three methods:</p>
+<p>• <strong>Listed FIRST</strong> on the shipping paper, OR<br>
+• Designated by an <strong>"X" or "RQ"</strong> in a column before the shipping description, OR<br>
+• Entered in a <strong>contrasting color</strong></p>
+
+<h3>Bulk Packaging Definition — §171.8</h3>
+<table class="it">
+<tr><th>Criteria</th><th>Capacity/Weight</th></tr>
+<tr><td>Liquid receptacle</td><td>Maximum capacity <strong>>119 gallons (450 L)</strong></td></tr>
+<tr><td>Solid receptacle</td><td>Net mass <strong>>882 lbs (400 kg)</strong> AND capacity <strong>>119 gallons</strong></td></tr>
+<tr><td>Gas receptacle</td><td>Water capacity <strong>>1,000 lbs (454 kg)</strong></td></tr>
+</table>
+
+<h3>Key Division 6.1 Distinction — Inhalation Hazard</h3>
+<p>This is a common test trap:</p>
+<p>• Division 6.1 with <strong>Poison Inhalation Hazard (PIH)</strong> = <strong>Table 1</strong> (placard for ANY amount)<br>
+• Division 6.1 <strong>Poison (NOT inhalation hazard)</strong> = <strong>Table 2</strong> (placard at 1,001+ lbs)</p>
+<p>The difference matters — PIH is far more dangerous because you can die just by breathing near it.</p>
+
+<h3>Safety Precautions for EVERY Inspection</h3>
+<div class="ob">ANY size of leakage or spillage = <strong>CEASE inspection immediately, ISOLATE the vehicle, NOTIFY the motor carrier and appropriate agencies</strong> with the nature/extent of leak and vehicle location.</div>
+<p>• Approach upwind when practical<br>
+• NEVER taste, touch, smell, or walk through any leaking material<br>
+• Smoking is prohibited near HazMat-placarded vehicles<br>
+• Review shipping documents for HazMat presence<br>
+• Reference the Emergency Response Guide (ERG)</p>
+<span class="src">Source: Participant Manual p. 2-8 through 2-18</span>
+</div>
+
+<div class="mod" id="m3id">
+<h2>Module 3: Carrier Identification</h2>
+<p>The motor carrier is the person or company <strong>contracted to move that particular load</strong>. The motor carrier does NOT necessarily own the truck. The carrier is ultimately responsible for the truck, driver, and load.</p>
+
+<div class="wb">NEVER use one source of information to identify the motor carrier. The inspection report will be of <strong>limited value</strong> if the incorrect carrier is entered, and carrier profile/SafetyNet data will be corrupted.</div>
+
+<h3>Marking Requirements — §390.21 (Green Book p. 473)</h3>
+<div class="rb">
+<div class="rt">§ 390.21 — Marking of CMVs</div>
+<p>• <strong>Legal name or single trade name</strong> of the motor carrier<br>
+• <strong>USDOT number</strong> (with or without leading zeros)<br>
+• "Operated by" precedes operating carrier name if other names appear<br>
+• Appear on <strong>both sides</strong> of self-propelled CMV<br>
+• Letters <strong>contrast sharply</strong> with background<br>
+• Readable from <strong>50 feet</strong> during daylight while stationary<br>
+• May be painted or removable device</p>
+</div>
+
+<p><strong>Rentals ≤30 days:</strong> May show lessor's info; lessee carries rental agreement in vehicle (§390.21(e)).</p>
+<p><strong>Driveaway services:</strong> Removable device on both sides OR rear of last unit.</p>
+
+<h3>USDOT Number — §392.9b (Green Book p. 546)</h3>
+<p>Unique identifier for a company. Must be <strong>active</strong> while operating in interstate commerce. A CMV providing interstate transportation must NOT operate without safety registration.</p>
+
+<div class="smr">
+<h4>📋 Module 3 Summary — Carrier Identification</h4>
+<ul>
+<li>The motor carrier is the person/company contracted to move the load — may NOT own the truck</li>
+<li>The inspection report will be of limited value if the incorrect carrier is entered</li>
+<li>System data will not be entered correctly if the incorrect carrier is entered</li>
+<li>Examine ALL documentation and interview the driver to determine the correct carrier</li>
+<li>If unable to identify the carrier, note it on the report and complete investigation — enforcement may not proceed prior to this</li>
+<li>Incorrectly identifying the motor carrier leads to improper ratings, DataQs filing, etc.</li>
+</ul>
+</div>
+</div>
+
+<div class="mod" id="m3auth">
+<h2>Operating Authority — §392.9a (Green Book p. 546)</h2>
+<p>Operating authority is <strong>frequently confused with USDOT safety registration</strong>. They are VERY different.</p>
+
+<div class="kp">Operating authority is required ONLY when <strong>ALL THREE</strong> conditions are met:<br>
+1. <strong>For-hire</strong><br>
+2. <strong>Interstate</strong><br>
+3. Transporting <strong>"non-exempt" cargo or passengers</strong></div>
+
+<p>USDOT safety registration (§392.9b) is required for <strong>ALL CMVs</strong> in interstate commerce — regardless of for-hire/private.</p>
+
+<h4>Operating Authority Types</h4>
+<p><strong>MC number</strong> — Motor Carrier authority<br>
+<strong>FF number</strong> — Freight Forwarder<br>
+<strong>MX number</strong> — Mexico-domiciled carriers</p>
+
+<div class="ob">A vehicle CAN be placed out of service when operating <strong>without operating authority or beyond the scope</strong> of its authority. (OOSC Part IV, Section 1 — p. 77-78 of OOSC)</div>
+
+<h4>From the OOSC Part IV — Administrative OOS (p. 77-79)</h4>
+<p>No CVSA decal shall be issued if the following are discovered during a Level I or V:<br>
+• No operating authority or beyond scope of operating authority<br>
+• Inactive USDOT number/safety registration<br>
+• No USDOT number/safety registration<br>
+• Operating while under a federal out-of-service order</p>
+
+<h3>Unified Carrier Registration (UCR)</h3>
+<p>State law requirement for carriers operating in interstate commerce. Must be verified via internet or phone — NO documentation required in vehicle. Fees required in <strong>41 states</strong> or from Canada/Mexico.</p>
+<span class="src">Source: Participant Manual p. 3-6; OOSC Part IV p. 77-79</span>
+</div>
+
+<div class="mod" id="m4cdl">
+<h2>Module 4: CDL Classes & Requirements</h2>
+
+<h3>Who Needs a CDL? — §383.3 (Green Book p. 297)</h3>
+<p>Every person who operates a CMV (as defined in §383.5) in interstate, foreign, or intrastate commerce requires a CDL. <strong>A driver can have only ONE CDL.</strong> (§383.21 — Green Book p. 305)</p>
+
+<h3>CDL Classes</h3>
+<table class="it">
+<tr><th>Class</th><th>Vehicle Requirements</th><th>Can Operate</th></tr>
+<tr><td><strong>A</strong></td><td>GCWR/GCW 26,001+ lbs WITH towed unit GVWR/GVW >10,000 lbs</td><td>Groups A, B, C (with endorsements)</td></tr>
+<tr><td><strong>B</strong></td><td>GVWR/GVW 26,001+ lbs single vehicle, or towing ≤10,000 lbs</td><td>Groups B, C (with endorsements)</td></tr>
+<tr><td><strong>C</strong></td><td>Under 26,001 lbs BUT: 16+ passengers (incl driver) OR requires HazMat placards</td><td>Group C only (with endorsements)</td></tr>
+</table>
+
+<div class="kp">If a vehicle does NOT meet CDL requirements of Class A or B, then check Class C. If it doesn't require placards AND has fewer than 16 passengers = <strong>no CDL needed</strong> under federal rules.</div>
+
+<p><strong>Mechanics:</strong> If a CMV is operated for a test drive on a public highway by a mechanic, shop hand, or other occasional driver, <strong>a CDL is required</strong>. (§383.3, Regulatory Guidance Q2)</p>
+
+<h3>Commercial Learner's Permit (CLP) — §383.5 (Green Book p. 301)</h3>
+<p>Authorizes behind-the-wheel training when accompanied by a CDL holder. CLP holders must be <strong>at least 18 years old</strong>.</p>
+
+<h3>CDL Exceptions — §383.3(d)</h3>
+<p>States MAY exempt: some military drivers, farmers within 150 miles, covered farm vehicles, firefighters/police, emergency response vehicle drivers, snow/ice removal drivers.</p>
+
+<div class="smr">
+<h4>📋 Module 4 Summary — CDL</h4>
+<ul>
+<li>A driver shall not be disqualified from operating a CMV</li>
+<li>A driver's license must be current</li>
+<li>A driver must possess the appropriate class CDL, when required</li>
+<li>A driver's CDL must contain the appropriate endorsements</li>
+<li>A driver shall follow all restrictions placed on the license</li>
+</ul>
+</div>
+</div>
+
+<div class="mod" id="m4end">
+<h2>CDL Endorsements — §383.93 (Green Book p. 325)</h2>
+<table class="it">
+<tr><th>Code</th><th>Endorsement</th><th>Required For</th><th>Key Details</th></tr>
+<tr><td><strong>T</strong></td><td>Doubles/Triples</td><td>Pulling double or triple trailers</td><td>Class A only; written exam</td></tr>
+<tr><td><strong>P</strong></td><td>Passengers</td><td>16+ passengers including driver</td><td>Any CDL class; written exam</td></tr>
+<tr><td><strong>N</strong></td><td>Tank Vehicle</td><td>Tanks ≥1,000 gallons OR multiple tanks >119 gal with aggregate ≥1,000 gal</td><td>Class A or B only</td></tr>
+<tr><td><strong>H</strong></td><td>Hazardous Materials</td><td>Transporting placarded HazMat (with CDL)</td><td>TSA screening every 5 years; written exam</td></tr>
+<tr><td><strong>X</strong></td><td>HM + Tank Combined</td><td>Placarded HazMat in tank vehicle</td><td>Combined H and N</td></tr>
+<tr><td><strong>S</strong></td><td>School Bus</td><td>Driving a school bus</td><td>Knowledge + skills test</td></tr>
+</table>
+
+<div class="wb">If a driver is NOT required to have a CDL, then the driver is NOT required to hold endorsements under federal regulation. Example: 25,000-lb truck with 1,200-gallon non-HM tank → no CDL needed → no N endorsement required.</div>
+
+<div class="wb">An empty storage container tank NOT designed for transportation, with ≥1,000-gal capacity, temporarily attached to a flatbed = NOT a tank vehicle (no N endorsement needed).</div>
+
+<div class="kp">A U.S. driver's HM endorsement requires TSA screening/HM determination every <strong>5 years</strong>. If Nlets or CDLIS shows TSA is expired and driver is transporting HM requiring endorsement → <strong>declare driver OOS</strong>. (OOSC Part I, Sec. 3.c)</div>
+<span class="src">Source: Participant Manual p. 4-8 to 4-9; OOSC Part I p. 6</span>
+</div>
+
+<div class="mod" id="m4rest">
+<h2>CDL Restrictions & OOS Triggers</h2>
+<h3>Common Restrictions — §383.95 / §383.153 (Green Book p. 327)</h3>
+<p>Air-Brake Restriction (L), Intrastate Only (K), Manual Transmission, Tractor-Trailer (no 5th wheel), Group A/B Passenger Vehicle, Medical Variance Restrictions.</p>
+
+<div class="ob">Operating a CMV in <strong>violation of restrictions</strong> → declare driver out of service (OOSC Part I, Sec. 3.d — §392.2/LCDLR)</div>
+<div class="ob">Does not possess <strong>proper class of license</strong> for vehicle being operated → declare driver OOS (OOSC Part I, Sec. 3.e — §383.91(a))</div>
+<div class="ob">Operating without <strong>proper endorsements</strong> → declare driver OOS (OOSC Part I, Sec. 3.c — §383.23(a)(2))</div>
+
+<h4>From the OOSC Part I (p. 6) — Key Notes:</h4>
+<p>• A driver with an <strong>intrastate restriction</strong> shall only be declared OOS if they are operating in a state that is NOT the license-issuing state at the time of inspection.<br>
+• A Mexican LFC <strong>Class E</strong> requires a double and/or HM endorsement(s) — declare driver OOS if not in possession.<br>
+• CDL disqualifications under §383.51 — Tables 1 and 2 list major and serious violations with disqualification periods.</p>
+<span class="src">Source: Participant Manual p. 4-10; OOSC Part I p. 5-6; Green Book p. 307-311</span>
+</div>
+
+<div class="mod" id="m5qual">
+<h2>Module 5: Driver Qualifications — §391.11 (Green Book p. 504)</h2>
+<p>Part 391 applies to CMVs as defined in §390.5 (<strong>10,001 lbs or more</strong>). All drivers must meet minimum qualifications.</p>
+
+<div class="rb">
+<div class="rt">§ 391.11 — General Qualifications (Green Book p. 504)</div>
+<p>A driver must:<br>
+• Be at least <strong>21 years of age</strong> (exceptions for military pilot, farm, and apprenticeship programs)<br>
+• Read and speak <strong>English sufficiently</strong> to converse, read road signs, understand signals<br>
+• Be <strong>physically qualified</strong> (§391.41)<br>
+• Have a valid CMV operator's license in <strong>only one state or jurisdiction</strong><br>
+• <strong>Not be disqualified</strong> to drive (§391.15 — Green Book p. 505)</p>
+</div>
+
+<h3>Disqualification — §391.15 (Green Book p. 505)</h3>
+<p>A driver is disqualified when: license revoked/suspended/canceled, convicted of a disqualifying offense, subject to a federal OOS order, found to have a prohibited drug/alcohol level.</p>
+
+<div class="smr">
+<h4>📋 Module 5 Summary — Driver Qualifications</h4>
+<ul>
+<li>A driver who is disqualified shall NOT drive a commercial vehicle</li>
+<li>A driver should be 21 years of age and able to communicate in English (unless exempt)</li>
+<li>Drivers must have a regular medical examination to verify fitness — a valid Mexican LFC is sufficient proof of medical qualification</li>
+<li>The medical qualification is built into the CDL in the U.S. — certificate not required to be carried by CDL holders (if submitted to state)</li>
+<li>Non-CDL drivers will still require a medical certificate or long form if required to be medically qualified</li>
+<li>Check medical cert for validity, signature, and conditions (vision or hearing)</li>
+<li>Always ensure CDL is not suspended/revoked and is proper class with required endorsements</li>
+<li>Verify SPE certificate is valid, if required</li>
+<li>Verify driver's status in the Drug and Alcohol Clearinghouse</li>
+</ul>
+</div>
+</div>
+
+<div class="mod" id="m5med">
+<h2>Medical Certification & SPE — §391.41, §391.49</h2>
+<h3>Physical Qualifications — §391.41 (Green Book p. 530)</h3>
+<p>Includes: no loss of foot/leg/hand/arm, no impairment of hand/finger interfering with prehension, must meet vision requirements (unless in waiver program), hearing requirements.</p>
+<p>Exam must be by medical examiner on the <strong>National Registry of Certified Medical Examiners</strong> — verify at nationalregistry.fmcsa.dot.gov.</p>
+
+<h3>Who Carries What?</h3>
+<table class="it">
+<tr><th>Driver Type</th><th>Requirement</th><th>OOS if Missing?</th></tr>
+<tr><td>CDL/CLP Driver</td><td>Medical built into CDL if submitted to state — does NOT need to carry card</td><td>Yes — if CDL response shows no medical on file (OOSC Part I, Sec. 4.b(3))</td></tr>
+<tr><td>Non-CDL Driver</td><td>MUST carry medical examiner's certificate OR physical exam long form</td><td>Yes (OOSC Part I, Sec. 4.b(3))</td></tr>
+<tr><td>Mexican LFC Driver</td><td>Valid LFC = assumed medically qualified</td><td>N/A if LFC is valid</td></tr>
+<tr><td>Canadian Driver</td><td>Medical built into classified license for most classes. Class 5 (all provinces except ON) or Class G (Ontario) may need separate medical</td><td>See Inspection Bulletin 2016-01</td></tr>
+</table>
+
+<p>Medical exam required every <strong>24 months</strong> (§391.45 — Green Book p. 530).</p>
+
+<h3>OOSC Part I, Section 4 — Medical OOS Triggers (p. 7)</h3>
+<div class="ob">Operating without corrective lenses or hearing aid as indicated on medical cert — §391.11(b)(4)</div>
+<div class="ob">Not in possession of valid medical certificate AND not in possession of exemptions for vision, hearing, insulin, epilepsy, or any condition likely to cause loss of consciousness — §391.41(a)(1)</div>
+<div class="ob">Operating with a <strong>fraudulent medical certificate</strong> — §390.35</div>
+
+<h3>SPE Certificate — §391.49 (Green Book p. 532)</h3>
+<p>For drivers with <strong>severely impaired/missing limbs</strong>. Valid up to <strong>2 years</strong>, renewable 30 days before expiration. Driver must carry SPE or legible copy whenever on duty.</p>
+<div class="ob">No SPE in possession when required, or not complying with SPE requirements → declare driver OOS (OOSC Part I, Sec. 4.a — §391.49(j))</div>
+<span class="src">Source: Participant Manual p. 5-3 to 5-6; OOSC Part I p. 6-7</span>
+</div>
+
+<div class="mod" id="m5ch">
+<h2>Drug & Alcohol Clearinghouse — §382.501(a) (Green Book p. 284)</h2>
+<p>FMCSA database containing info on CDL holder violations of drug/alcohol testing programs. Employers must query before permitting drivers to operate and <strong>annually</strong> for current employees.</p>
+<p>Records remain <strong>5 years</strong> or until return-to-duty process completed, whichever is later.</p>
+<div class="ob">Driver found in <strong>prohibited status</strong> in the Clearinghouse → cite under <strong>§392.15</strong> → declare driver OUT OF SERVICE (OOSC Part I, Sec. 2)</div>
+<span class="src">Source: Participant Manual p. 5-7; Inspection Bulletin 2020-02</span>
+</div>
+
+<div class="mod" id="m6ov">
+<h2>Module 6: Hours of Service — Overview</h2>
+<p>This is <strong>35% of the entire course (14 of 40 hours)</strong>. The exam WILL have heavy HOS content including logbook/graph-grid questions.</p>
+
+<div class="rb">
+<div class="rt">Part 395 — Hours of Service (Green Book starts p. 615)</div>
+<p>FMCSA established HOS regulations to keep <strong>fatigued drivers off public roadways</strong>. Rules apply to all motor carriers and drivers with specific exceptions in §395.1.</p>
+</div>
+
+<h3>Property-Carrying CMV — Four Rules</h3>
+<table class="it">
+<tr><th>Rule</th><th>Limit</th><th>Regulation</th><th>Green Book ~</th></tr>
+<tr style="background:rgba(248,81,73,.08)"><td><strong>11-Hour Driving</strong></td><td>No driving after <strong>11 hours of DRIVING</strong></td><td>§395.3(a)(3)(i)</td><td>p. 628</td></tr>
+<tr style="background:rgba(248,81,73,.12)"><td><strong>14-Hour Window</strong></td><td>No driving after <strong>14 hours ELAPSED TIME</strong> (clock does NOT stop)</td><td>§395.3(a)(2)</td><td>p. 628</td></tr>
+<tr><td><strong>30-Minute Break</strong></td><td><strong>30-min interruption</strong> before 8 hours of driving</td><td>§395.3(a)(3)(ii)</td><td>p. 628</td></tr>
+<tr><td><strong>10-Hour Off-Duty</strong></td><td>≥<strong>10 consecutive hours</strong> off before new shift</td><td>§395.3(a)(1)</td><td>p. 628</td></tr>
+<tr><td><strong>60-Hr / 7 Days</strong></td><td>Carrier NOT operating every day</td><td>§395.3(b)(1)</td><td>p. 628</td></tr>
+<tr><td><strong>70-Hr / 8 Days</strong></td><td>Carrier operating <strong>every day</strong></td><td>§395.3(b)(2)</td><td>p. 628</td></tr>
+</table>
+
+<h3>Passenger-Carrying CMV — Three Rules (Not this course, but know they exist)</h3>
+<p>10-Hour Driving Rule, 15-Hour On-Duty Rule, 60/70-Hour Rule. NOT subject to 30-minute break.</p>
+
+<div class="smr">
+<h4>📋 Module 6 Summary — Hours of Service (MEMORIZE THIS)</h4>
+<ul>
+<li><strong>All CMVs:</strong> A driver must maintain a RODS on an ELD unless running under an exemption</li>
+<li><strong>All CMVs:</strong> Always inspect for false RODS</li>
+<li><strong>All CMVs:</strong> Remember the exemptions in §395.1</li>
+<li><strong>All CMVs:</strong> Drivers need to submit RODS and supporting documents to carrier within 13 days</li>
+<li><strong>All CMVs:</strong> A driver must abide by the HOS rules of the country in which he/she is driving</li>
+<li><strong>Property:</strong> A driver can drive for 11 hours, then must take 10 hours off</li>
+<li><strong>Property:</strong> A driver cannot drive after 14 hours on the shift</li>
+<li><strong>Property:</strong> A driver can be on duty for either 60 hours in 7 days or 70 hours in 8 days</li>
+<li><strong>Property:</strong> A driver must observe the 30-minute interruption in driving after 8 hours</li>
+<li><strong>Property:</strong> Driver can reset the 60/70-Hour Rule with 34 hours off</li>
+</ul>
+</div>
+</div>
+
+<div class="mod" id="m6duty">
+<h2>Duty Status Categories</h2>
+<table class="it">
+<tr><th>Status</th><th>Definition</th><th>Key Points</th></tr>
+<tr><td><strong>Off-Duty</strong></td><td>Completely relieved of ALL duty, responsibility, and obligation</td><td>Freedom to leave vehicle; meals, rest, sleep; waiting at home with pager = off-duty</td></tr>
+<tr><td><strong>Sleeper Berth</strong></td><td>Time reading, relaxing, sleeping in a qualifying sleeper berth</td><td>Must meet specific dimensions and environmental requirements</td></tr>
+<tr><td><strong>Driving</strong></td><td>Any time operating or controlling a CMV</td><td>Counts toward 11-hour limit</td></tr>
+<tr><td><strong>On-Duty (Not Driving)</strong></td><td>All time from when driver begins work until relieved</td><td>Includes: waiting to be dispatched, inspecting/servicing vehicle, loading/unloading, repairing disabled CMV, any compensated work for any employer</td></tr>
+</table>
+
+<div class="wb"><strong>On-duty (not driving)</strong> specifically includes: time in/on a CMV (except resting in parked vehicle unless HM §397.5, in sleeper berth, or up to 3 hours riding in passenger seat before/after 7+ hours SB); time traveling for drug/alcohol testing; performing ANY compensated work for a non-motor-carrier.</div>
+<span class="src">Source: Participant Manual p. 6-3 to 6-4</span>
+</div>
+
+<div class="mod" id="m6rules">
+<h2>11/14/30-Min/60-70 Rules — Detailed</h2>
+
+<h3>14-Hour Rule — §395.3(a)(2)</h3>
+<p>A driver <strong>shall not drive</strong> for any period after the end of the <strong>14th hour</strong> after coming on duty following a qualifying off-duty period.</p>
+<div class="ob">Violations begin when the driver <strong>DRIVES</strong> after the 14th hour. The 14-hour clock includes ALL time — on-duty AND off-duty (except qualifying sleeper berth pairs). The clock does NOT stop for off-duty breaks.</div>
+<p><strong>OOSC Part I, Section 9(2):</strong> Driving beyond the 14th hour after coming on duty following 10 consecutive hours off duty → Declare driver OOS until eligibility to drive is re-established.</p>
+
+<h3>11-Hour Rule — §395.3(a)(3)(i)</h3>
+<p>A driver <strong>shall not drive</strong> after reaching the <strong>11th hour of DRIVING</strong> time. Only actual driving time counts.</p>
+<p><strong>OOSC Part I, Section 9(1):</strong> Driving more than 11 hours following 10 consecutive hours off duty → Declare driver OOS.</p>
+
+<h3>30-Minute Break — §395.3(a)(3)(ii)</h3>
+<p>Driver must take a 30-minute interruption from driving before accumulating <strong>8 hours of driving</strong>. Can be satisfied by off-duty, sleeper berth, OR on-duty (not driving) time, or any combination.</p>
+<p>Does NOT apply to: short-haul exemption drivers, passenger-carrying drivers.</p>
+
+<h3>60/70-Hour Rules — §395.3(b)</h3>
+<p><strong>60-Hour/7 Days (§395.3(b)(1)):</strong> Carrier NOT operating every day.<br>
+<strong>70-Hour/8 Days (§395.3(b)(2)):</strong> Carrier operating every day.</p>
+<p><strong>How to determine:</strong> If driver has logged work for all 7 previous days → 70-hour. Ask if carrier dispatches every day → 70-hour. If not → 60-hour.</p>
+<p><strong>OOSC Part I, Section 9(3):</strong> Driving after being on duty more than 60 hours in 7 consecutive days (60-Hour Rule) or 70 hours in 8 consecutive days (70-Hour Rule) → Declare driver OOS until eligibility re-established.</p>
+
+<h3>34-Hour Reset — §395.3(c)(1)</h3>
+<p><strong>34+ consecutive hours</strong> off duty or in sleeper berth (or combination) resets the 60/70 cumulative cycle to zero. Property-carrying drivers only. Driver does NOT have to reset — can manage hours to stay under limit.</p>
+<span class="src">Source: Participant Manual p. 6-22 to 6-46; OOSC Part I p. 10</span>
+</div>
+
+<div class="mod" id="m6sb">
+<h2>Sleeper Berth & Rest Options — §395.1(g) (Green Book p. 616)</h2>
+<table class="it">
+<tr><th>Option</th><th>Description</th><th>Regulation</th></tr>
+<tr><td><strong>1</strong></td><td>10 consecutive hours OFF-DUTY (not in sleeper berth)</td><td>§395.1(g)(1)(i)(A)</td></tr>
+<tr><td><strong>2</strong></td><td>10 consecutive hours IN SLEEPER BERTH</td><td>§395.1(g)(1)(i)(B)</td></tr>
+<tr><td><strong>3</strong></td><td>10 consecutive hours OFF-DUTY + SLEEPER combined (must be continuous and uninterrupted)</td><td>§395.1(g)(1)(i)(C)</td></tr>
+<tr><td style="background:rgba(248,81,73,.08)"><strong>4 — SPLIT</strong></td><td style="background:rgba(248,81,73,.08)">Equivalent of at least 10 hours: <strong>≥7 hours in sleeper berth</strong> + separate period of <strong>≥2 hours</strong> (sleeper berth, off-duty, or combination) = minimum 10 hours total</td><td style="background:rgba(248,81,73,.08)">§395.1(g)(1)(i)(E)(ii)</td></tr>
+</table>
+
+<div class="kp"><strong>Split Sleeper Guidance:</strong> When more than two qualifying rest periods are available to pair, pair the ones that <strong>BENEFIT THE DRIVER MOST</strong>. Calculate multiple combinations. The additional rest period not in the pair does NOT stop the 14-hour clock.</div>
+
+<div class="kp"><strong>Intent to take qualifying break:</strong> If a driver is stopped at roadside and has taken a qualifying break that would otherwise put them over the 14-hour clock, give the driver the <strong>benefit of the doubt</strong> that they will complete a qualifying pair. If they don't take the second qualifying break later, they would be cited at that point.</div>
+<span class="src">Source: Participant Manual p. 6-10 to 6-13, 6-26</span>
+</div>
+
+<div class="mod" id="m6rods">
+<h2>RODS Requirements — §395.8 (Green Book p. 629)</h2>
+<h3>Paper RODS Must Include (§395.8(b)-(h))</h3>
+<p><strong>Start of day:</strong> Date, truck/trailer numbers, carrier name(s) (city and state — street address NOT required), 24-hour start time, driver name, co-driver name, shipping doc# or shipper name/commodity.</p>
+<p><strong>During day:</strong> Hours per status to nearest <strong>15-minute increment</strong>; location at every duty status change (municipality + state abbreviation — municipality cannot be abbreviated, GPS-only not acceptable).</p>
+<p><strong>End of day:</strong> Total hours per status (must equal 24), total distance driven (excluding PC), driver signature (no rubber stamps). Entries must be legible and in driver's own handwriting.</p>
+
+<h3>Key RODS Numbers</h3>
+<table class="it">
+<tr><th>Item</th><th>Number</th><th>Regulation</th></tr>
+<tr><td>RODS driver must produce at roadside</td><td>Current trip + <strong>preceding 7 days</strong></td><td>§395.8(k)(2)</td></tr>
+<tr><td>Submit RODS + supporting docs to carrier</td><td>Within <strong>13 days</strong></td><td>§395.8(a)(2)</td></tr>
+<tr><td>Carrier retains RODS</td><td>Minimum <strong>6 months</strong></td><td>§395.8(k)(1)</td></tr>
+<tr><td>Max supporting docs per 24 hours</td><td><strong>8</strong> (if available)</td><td>§395.11</td></tr>
+<tr><td>Graph-grid increments</td><td><strong>15-minute</strong> increments / 24 hours total</td><td>§395.8</td></tr>
+<tr><td>Multiple days off on one RODS</td><td>Allowed (e.g., 48 hrs on one RODS)</td><td>OP 15, 10.b.(3)</td></tr>
+</table>
+
+<h3>Personal Conveyance — §395.8 Guidance Q26</h3>
+<p>Driver may record <strong>off-duty</strong> when completely relieved of ALL work. CMV can be laden since load is not being transported for commercial benefit.</p>
+<p><strong>Valid uses:</strong> En-route lodging to restaurant, commuting home, traveling to safe rest location after loading/unloading, moved at request of safety official, transporting personal property.</p>
+<div class="ob"><strong>PC CANNOT be used to:</strong> Bypass available rest areas to get closer to destination, return to terminal to pick up another load, reposition equipment at carrier direction, travel to/from repair facilities, extend the duty day. Driving into PC directly after nearing 11/14 limits is a <strong>RED FLAG</strong>.</div>
+<span class="src">Source: Participant Manual p. 6-58 to 6-61, 6-79</span>
+</div>
+
+<div class="mod" id="m6eld">
+<h2>ELD Requirements — §395.22 (Green Book p. 639+)</h2>
+<p>ELDs must be: synchronized with CMV, registered with FMCSA, viewable outside CMV, able to produce graph-grid, able to transfer files.</p>
+
+<h3>ELD Exceptions — Paper RODS Allowed</h3>
+<p>• Driver requires RODS for <strong>≤8 days in any 30-day period</strong><br>
+• <strong>Driveaway/towaway</strong> operations (vehicle is the commodity, or RV with wheels on ground)<br>
+• CMV manufactured <strong>before model-year 2000</strong> or engine before 2000<br>
+• Rented CMV for <strong>≤8 days</strong> (with exemption doc and rental agreement)<br>
+• ELD <strong>malfunction</strong> (up to 8 days or longer with FMCSA extension)</p>
+
+<h3>ELD Info Packet Required on CMV — §395.22(h)</h3>
+<p>User manual, data transfer instruction sheet, malfunction reporting instructions, <strong>blank RODS graph-grids for minimum 8 days</strong> (can be electronic).</p>
+
+<h3>ELD Malfunction — §395.34</h3>
+<p>• Driver notifies carrier within <strong>24 hours in writing</strong><br>
+• Check if previous 7 days accessible; if not, reconstruct on paper<br>
+• Continue paper RODS until repaired<br>
+• Carrier must repair within <strong>8 days</strong> (or request extension within 5 days)</p>
+
+<h3>Nominal Violations</h3>
+<p>ELDs record to the minute. Driving-limit violations <strong>&lt;15 minutes</strong> on ELDs/logging software = <strong>nominal violations</strong>.</p>
+
+<h3>Revoked ELD</h3>
+<div class="ob">A device on the <strong>revoked list</strong> cannot be considered an ELD — driver is considered to have <strong>NO RODS</strong>. Cite §395.8(a)(1). Check: eld.fmcsa.dot.gov/List</div>
+<span class="src">Source: Participant Manual p. 6-62 to 6-68; Inspection Bulletin 2017-05</span>
+</div>
+
+<div class="mod" id="m6ex">
+<h2>HOS/RODS Exemptions — §395.1 (Green Book p. 615-619)</h2>
+<table class="it">
+<tr><th>Exemption</th><th>Key Conditions</th><th>Regulation</th></tr>
+<tr><td><strong>Short-Haul CDL (150 mi)</strong></td><td>Within 150 air-miles, ≤11 hrs driving, return in 14 hrs, 10 hrs off. No RODS, no supporting docs, no 30-min break. Carrier maintains time records.</td><td>§395.1(e)(1)</td></tr>
+<tr><td><strong>Short-Haul Non-CDL (150 mi)</strong></td><td>Same + exempt from 14-hr rule too. 14 hrs 5/7 days, 16 hrs 2/7 days.</td><td>§395.1(e)(2)</td></tr>
+<tr><td><strong>Adverse Driving</strong></td><td>+2 hrs driving/on-duty; conditions NOT known at trip start. Includes snow/ice but NOT border delays or rush hour. ELD annotation required.</td><td>§395.1(b)</td></tr>
+<tr><td><strong>Emergency</strong></td><td>Exempt from ALL HOS for the run if run reasonably could have been done absent emergency.</td><td>§395.1(b)(2)</td></tr>
+<tr><td><strong>Driver-Salesperson</strong></td><td>Exempt from 60/70 if total driving ≤40 hrs in 7 days</td><td>§395.1(c)</td></tr>
+<tr><td><strong>Oilfield Operations</strong></td><td>24-hr reset for 70/8 cycle; waiting time at well site = off-duty for specially trained drivers. NOT eligible for 150-mile short-haul.</td><td>§395.1(d)</td></tr>
+<tr><td><strong>Retail Dec 10-25</strong></td><td>100 air-mile radius; exempt from 11/14/30/60-70</td><td>§395.1(f)</td></tr>
+<tr><td><strong>Alaska</strong></td><td>15 hrs driving, 20 hrs on-duty, 70/7 or 80/8; no 30-min break. Adverse driving = complete the run (unlimited).</td><td>§395.1(h)</td></tr>
+<tr><td><strong>Hawaii</strong></td><td>No RODS if carrier maintains time records for 6 months</td><td>§395.1(i)</td></tr>
+<tr><td><strong>Agriculture (150 mi)</strong></td><td>ALL HOS exempt within 150 air-miles of source. Livestock/bees/insects also exempt within 150 mi of final destination.</td><td>§395.1(k)</td></tr>
+<tr><td><strong>16-Hour Extension</strong></td><td>Once per 60/70 cycle; returning to reporting location for prior 5 days; released within 16 hrs. Needs RODS.</td><td>§395.1(o)</td></tr>
+<tr><td><strong>Motion Picture</strong></td><td>100 air-miles; 10 hrs driving, 15 hrs on-duty after 8 hrs off</td><td>§395.1(p)</td></tr>
+<tr><td><strong>Bees (loaded)</strong></td><td>Exempt from 30-min break</td><td>§395.1(u)</td></tr>
+<tr><td><strong>Livestock (loaded)</strong></td><td>Exempt from 30-min break</td><td>§395.1(v)</td></tr>
+<tr><td><strong>Utility Service</strong></td><td>Exempt from all HOS rules</td><td>§395.1(n)</td></tr>
+<tr><td><strong>Covered Farm Vehicle</strong></td><td>Exempt from all HOS; same weight/distance as §390.39</td><td>§395.1(s)</td></tr>
+</table>
+<span class="src">Source: Participant Manual p. 6-69 to 6-75; Green Book p. 615-619</span>
+</div>
+
+<div class="mod" id="m6false">
+<h2>False RODS & ELD Tampering</h2>
+<h3>Why Drivers Falsify</h3>
+<p>Money (paid by mile, not paid for loading time), family pressures, shipper pressure, unreasonable dispatcher demands, the body clock (feeling rested before legal rest time complete).</p>
+
+<h3>Methods of Falsification</h3>
+<table class="it">
+<tr><th>Method</th><th>Description</th></tr>
+<tr><td><strong>Compression</strong></td><td>Distance in less time than possible, OR fewer miles than actual distance</td></tr>
+<tr><td><strong>Ghost Driver</strong></td><td>Co-driver doesn't exist; lead driver records SB while actually driving</td></tr>
+<tr><td><strong>Multiple Logbooks</strong></td><td>Only compliant book presented at roadside</td></tr>
+<tr><td><strong>Dropped Trip</strong></td><td>Failing to record a delivery/pickup off main route, or showing off-duty for an entire trip</td></tr>
+<tr><td><strong>Failing to Record On-Duty</strong></td><td>Shortening fuel stops, loading/unloading time, inspection time</td></tr>
+<tr><td><strong>Driving During Off-Duty/SB</strong></td><td>Recording SB or off-duty while actually driving; "backing up" the RODS</td></tr>
+<tr><td><strong>PC Misuse</strong></td><td>Using personal conveyance to extend duty day or get closer to destination</td></tr>
+<tr><td><strong>Back-Office Edits</strong></td><td>ELD/third party companies changing RODS in the back office</td></tr>
+</table>
+
+<h3>False RODS vs. ELD Tampering — CRITICAL DISTINCTION</h3>
+<table class="it">
+<tr><th></th><th>False RODS — §395.8(e)(1)</th><th>ELD Tampering — §395.8(e)(2)</th></tr>
+<tr><td><strong>Applies to</strong></td><td>Paper, Software, OR ELD</td><td><strong>ELD ONLY</strong></td></tr>
+<tr><td><strong>Can determine driving/rest?</strong></td><td>YES — with supporting docs</td><td><strong>NO</strong> — impossible to determine</td></tr>
+<tr><td><strong>OOS Action</strong></td><td>Cite + OOS if driver is currently over hours since last qualifying rest</td><td>Cite + OOS if discovered on <strong>ANY day in prior 7 days or current day</strong></td></tr>
+<tr><td><strong>OOS Duration (Property)</strong></td><td>Until eligibility re-established</td><td><strong>10 consecutive hours</strong></td></tr>
+</table>
+
+<h4>ELD Tampering Examples (from OOSC Part I, Sec. 9(8) — p. 11)</h4>
+<p>• Creating fictitious ELD accounts for non-existent drivers<br>
+• Disconnecting ELD from vehicle's ECM<br>
+• Driver logs out and drives with no driving time or unidentified driving<br>
+• Unauthorized edits disguising driving/rest (often by third party with no edit indication)<br>
+• Assigning driving time to fictitious co-driver</p>
+
+<div class="ob">ELD Tampering — §395.8(e)(2): RODS recorded on an ELD does not accurately reflect duty status due to disabled, reengineered, reprogrammed, or tampered data, and it is <strong>NOT possible to determine when driving and rest breaks occurred</strong>. Declare driver OOS for <strong>10 consecutive hours</strong>. (OOSC Part I, Sec. 9, Item *8)</div>
+<span class="src">Source: Participant Manual p. 6-76 to 6-91; OOSC Part I p. 10-11; Inspection Bulletin 2026-02</span>
+</div>
+
+<div class="mod" id="m6oos">
+<h2>HOS Out-of-Service Criteria (OOSC Part I, Section 9)</h2>
+<p>These are the specific conditions from the OOSC that result in OOS for HOS violations. Reference: OOSC Part I, pages 9-11.</p>
+
+<h3>Property-Carrying Drivers (§395.3)</h3>
+<div class="ob"><strong>(1) 11-Hour Rule:</strong> Driving more than 11 hours following 10 consecutive hours off duty. OOS until eligibility re-established.</div>
+<div class="ob"><strong>(2) 14-Hour Rule:</strong> Driving beyond the 14th hour after coming on duty following 10 consecutive hours off. OOS until eligibility re-established.</div>
+<div class="ob"><strong>(3) 60/70-Hour Rule:</strong> Driving after being on duty more than 60 hours in 7 days OR 70 hours in 8 days. OOS until eligibility re-established.</div>
+<div class="ob"><strong>(4) No RODS:</strong> No RODS in possession when required. (§395.8(a)(1)) OOS for <strong>10 consecutive hours</strong>.</div>
+<div class="ob"><strong>(5) No Previous 7 Days:</strong> Failing to have RODS for previous 7 consecutive days. (§395.8(k)(2)) OOS for <strong>10 consecutive hours</strong>.</div>
+<div class="ob"><strong>*(6) False RODS — Qualifying Rest Break:</strong> RODS does not accurately reflect duty statuses from last qualifying rest break and disguises being over 11/14. (§395.8(e)(1)) OOS until eligibility re-established.</div>
+<div class="ob"><strong>*(7) False RODS — 7/8-Day Period:</strong> RODS does not accurately reflect on-duty time in 60/70-hour period and disguises being over limit. (§395.8(e)(1)) OOS until eligibility re-established.</div>
+<div class="ob"><strong>*(8) ELD Tampering:</strong> RODS on ELD does not reflect duty status due to disabled/reengineered/tampered data and it is NOT possible to determine driving/rest. (§395.8(e)(2)) OOS for <strong>10 consecutive hours</strong>.</div>
+
+<h3>Key Exception for RODS</h3>
+<div class="kp"><strong>§395.13(b)(3):</strong> A driver failing only to have a RODS current on the day of examination AND the prior day, but has completed RODS up to that time (previous 6 days), will be <strong>given the opportunity to make the RODS current</strong> — NOT automatically OOS.</div>
+
+<h3>ELD OOS Continuation Rules</h3>
+<p>After 10 hours (property) or 8 hours (passenger) OOS, driver may continue to final destination with paper RODS and copy of inspection report. If stopped again, must show inspection report + evidence (e.g., BOL) of original trip continuation.</p>
+<span class="src">Source: OOSC Part I, Section 9, p. 9-11; Participant Manual p. 6-92, 6-102</span>
+</div>
+
+<div class="mod" id="m7rep">
+<h2>Module 7: Reports & Completing the Inspection</h2>
+
+<h3>Step 11: DVIR — §396.11/§392.7 (Green Book p. 685/545)</h3>
+<p>Drivers must be satisfied these components are in safe operating condition: service brakes (incl. trailer connections), parking brake, steering, lighting devices & reflectors, tires, horn, windshield wipers, mirrors, coupling devices, wheels & rims, emergency equipment.</p>
+<div class="kp">In the U.S., there is <strong>NO requirement</strong> for drivers to document proof of a DVIR. Drivers must record defects found during post-trip and review previous day's DVIR for repairs.</div>
+
+<h3>Step 12: Periodic Inspection — §396.17 (Green Book p. 689)</h3>
+<p>CMVs must be inspected at least once every <strong>12 months</strong>. Documentation on vehicle must be at least ONE of:</p>
+<p>1. Copy of the inspection report<br>2. Other form of documentation based on the report (e.g., sticker/decal)</p>
+
+<h3>Step 13: Complete the Inspection</h3>
+<p>The inspection report <strong>MUST be completed whether or not violations/defects are found</strong>. It verifies the driver was with the inspector. Document all violations. Explain violations to driver, return documents, take enforcement/OOS action, advise when they may drive again.</p>
+
+<div class="smr">
+<h4>📋 Module 7 Summary — Reports</h4>
+<ul>
+<li>Drivers must be satisfied that required vehicle components are in safe operating condition before driving</li>
+<li>There is no U.S. requirement to carry proof of a DVIR</li>
+<li>CMVs must be periodically inspected at least once every 12 months</li>
+<li>Documentation of periodic inspection must be on the vehicle</li>
+<li>The inspection report must be completed whether or not violations are found</li>
+<li>Follow correct and current out-of-service procedures when applicable</li>
+</ul>
+</div>
+</div>
+
+<div class="mod" id="oosc">
+<h2>🛑 OOSC Part I — Driver OOS Criteria Reference</h2>
+<p>From your North American Standard Out-of-Service Criteria handbook (Rev. April 1, 2026). Part I covers driver OOS (pages 3-17).</p>
+
+<div class="rb">
+<div class="rt">OOSC Policy Statement</div>
+<p>"Authorized personnel shall declare out of service any driver who presents an <strong>imminent hazard</strong> precluding safe operation of a CMV. The OOS duration may be for a specified period of time or until a required condition is met."</p>
+<p><strong>"Imminent hazard"</strong> means the existence of any condition of a driver that <strong>substantially increases the likelihood of serious injury if not discontinued immediately</strong>.</p>
+<p>NOTE: The whole of Part I does NOT apply to a co-driver.</p>
+</div>
+
+<h3>OOSC Part I Sections</h3>
+<table class="it">
+<tr><th>Section</th><th>Topic</th><th>OOS Page</th></tr>
+<tr><td>1</td><td>Driver Impairment (illness/fatigue)</td><td>p. 4</td></tr>
+<tr><td>2</td><td>Alcohol/Drugs/Clearinghouse</td><td>p. 4-5</td></tr>
+<tr><td>3</td><td>Driver's License (class, endorsements, restrictions, disqualification)</td><td>p. 5-6</td></tr>
+<tr><td>4</td><td>Medical/Physical Requirements (SPE, medical cert)</td><td>p. 6-7</td></tr>
+<tr><td>5-8</td><td>Seatbelt, vehicle condition, etc.</td><td>p. 8</td></tr>
+<tr><td><strong>9</strong></td><td><strong>Record of Duty Status — U.S. (11/14/60-70/RODS/False/ELD)</strong></td><td><strong>p. 9-11</strong></td></tr>
+<tr><td>10</td><td>Fatigue (Canadian)</td><td>p. 12</td></tr>
+<tr><td>11</td><td>RODS — Canada</td><td>p. 13-15</td></tr>
+<tr><td>12</td><td>RODS — Mexico</td><td>p. 16-17</td></tr>
+</table>
+</div>
+
+<div class="mod" id="ooscadmin">
+<h2>🛑 OOSC Part IV — Administrative OOS (p. 77-79)</h2>
+<p>These violations prohibit the <strong>motor carrier</strong> from operating until the condition is corrected.</p>
+
+<h3>1. Operating Authority — §392.9a</h3>
+<div class="ob">Operating without required operating authority OR beyond the scope of operating authority → Declare <strong>vehicle</strong> OOS until proper authority obtained.</div>
+
+<h3>2. Inactive/No USDOT Number — §392.9b(a)</h3>
+<div class="ob"><strong>Inactive USDOT:</strong> Operating with de-activated or inactive USDOT number → vehicle OOS until USDOT is active.</div>
+<div class="ob"><strong>No USDOT:</strong> Operating with no USDOT number when required AND history of operating without → vehicle OOS until number obtained.</div>
+
+<h3>3. Mexico-Domiciled Carriers in U.S.</h3>
+<p>Mexico carrier (USDOT X Number) granted provisional authority that does not display a current CVSA decal on the power unit → vehicle OOS until inspection passes and decal issued.</p>
+
+<h3>4. Federal Out-of-Service Orders</h3>
+<div class="ob">Operating while an existing motor carrier OOS order issued by FMCSA is in effect → vehicle OOS until the order has been satisfied.</div>
+
+<h3>Seven FMCSA OOS Types (from OOSC p. 79)</h3>
+<table class="it">
+<tr><th>OOS Order Type</th><th>Prohibited Interstate?</th><th>Prohibited Intrastate?</th></tr>
+<tr><td>Imminent Hazard</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>UNSAT = UNFIT</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>New Entrant — Refusal</td><td>Yes</td><td>No</td></tr>
+<tr><td>New Entrant — Failure</td><td>Yes</td><td>No</td></tr>
+<tr><td>New Entrant — Expedited Actions</td><td>Yes</td><td>No</td></tr>
+<tr><td>Failure to Pay</td><td>Yes</td><td>No</td></tr>
+<tr><td>Denial of Access</td><td>Yes</td><td>No</td></tr>
+</table>
+<div class="wb"><strong>Enforcement Guidance:</strong> All OOS orders must be confirmed. Vehicles shall only be declared OOS after <strong>online or telephonic verification</strong> of the motor carrier's OOS order.</div>
+
+<div class="kp">Only <strong>Imminent Hazard</strong> and <strong>UNSAT/UNFIT</strong> prohibit BOTH interstate AND intrastate operation. All others prohibit interstate only.</div>
+<span class="src">Source: OOSC Part IV, p. 77-79</span>
+</div>
+
+<div class="mod" id="quiz">
+<h2>📝 Practice Questions — 50+ Questions All Modules</h2>
+<p>Test your knowledge. Select a topic or take all questions. Each answer includes the source reference.</p>
+<div class="qc" id="qCtrl"></div>
+<div class="sbar" id="sBar" style="display:none">
+<div>Score: <span class="sc" id="scD">0/0</span></div>
+<button class="cbtn" onclick="chk()">Check All Answers</button>
+<button class="cbtn" onclick="rst()" style="background:var(--sf2);color:var(--tx);border:1px solid var(--bd)">Reset</button>
+</div>
+<div id="qCont"></div>
+</div>
+
+</main>
+<script>
+function go(id){
+document.querySelectorAll('.mod').forEach(m=>m.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+document.querySelectorAll('.nl').forEach(l=>l.classList.remove('active'));
+if(event&&event.target)event.target.classList.add('active');
+if(window.innerWidth<900)tSb();
+window.scrollTo(0,0);
+}
+function tSb(){
+document.querySelector('.sb').classList.toggle('open');
+document.querySelector('.ov').classList.toggle('show');
+}
+const Q=[{"cat": "M1", "q": "Under \u00a7390.5, what is the minimum GVWR/GVW threshold for a CMV in interstate commerce?", "o": ["8,001 lbs", "10,001 lbs", "26,001 lbs", "15,000 lbs"], "c": 1, "e": "\u00a7390.5 defines CMV as 10,001 lbs or more GVWR/GCWR or GVW/GCW, whichever is greater. (Manual p. 1-12; Green Book p. 462)"}, {"cat": "M1", "q": "A bus with seating capacity of 20 (empty, not for hire) \u2014 is it a CMV under \u00a7390.5?", "o": ["Yes \u2014 exceeds 15-passenger threshold", "No \u2014 it's empty", "No \u2014 not for compensation", "Yes \u2014 but only intrastate"], "c": 0, "e": "Designed to transport >15 passengers including driver, not for compensation = CMV. Empty doesn't matter \u2014 it's the design capacity. (Manual p. 1-12)"}, {"cat": "M1", "q": "The GCWR of the power unit will NOT be used to define a CMV when:", "o": ["The vehicle is under 10,001 lbs", "The power unit is not towing another vehicle", "The driver has no CDL", "The vehicle is in intrastate commerce"], "c": 1, "e": "GCWR of power unit is not used when the power unit is not towing. (Manual p. 1-12)"}, {"cat": "M1", "q": "How many exceptions to the FMCSR are listed under \u00a7390.3T(f)?", "o": ["5", "6", "8", "10"], "c": 2, "e": "There are 8 exceptions: school bus, government, personal property, corpses/sick, emergency vehicles, 9-15 passengers, propane/pipeline, pipeline welding. (Manual p. 1-20)"}, {"cat": "M1", "q": "Do the \u00a7390.3T(f) exceptions apply to Part 383 (CDL)?", "o": ["Yes, all exceptions apply", "No \u2014 exceptions do NOT apply to Part 383", "Only exceptions 1-4 apply", "Only the farm vehicle exception applies"], "c": 1, "e": "These exceptions do NOT apply to Part 383. CDL requirements may still apply. (Manual p. 1-20)"}, {"cat": "M1", "q": "A Covered Farm Vehicle over 26,001 lbs is exempt within what distance for interstate commerce?", "o": ["100 air-miles", "150 air-miles of the farm", "200 air-miles", "Anywhere in the U.S."], "c": 1, "e": "CFVs >26,001 lbs: exempt within state of registration or 150 air-miles of farm. \u226426,001 lbs: exempt anywhere. (Manual p. 1-20; Green Book p. 478)"}, {"cat": "M1", "q": "A farm vehicle driver of an ARTICULATED CMV must be at least what age?", "o": ["16", "18", "21", "No age requirement"], "c": 1, "e": "Farm vehicle drivers of articulated CMVs must be at least 18 years old and medically qualified. (Manual p. 5-7; \u00a7391.2)"}, {"cat": "M2", "q": "Which regulation prohibits texting while driving a CMV?", "o": ["\u00a7392.16", "\u00a7392.71", "\u00a7392.80", "\u00a7392.60"], "c": 2, "e": "\u00a7392.80 prohibits texting. \u00a7392.82 covers handheld phones. (Manual p. 2-2; Green Book p. 550)"}, {"cat": "M2", "q": "What is the required order for HazMat shipping paper description?", "o": ["Name, UN#, Class, PG, Qty", "UN#, Name, Class, PG, Qty", "Class, UN#, Name, PG, Qty", "Name, Class, UN#, Qty, PG"], "c": 1, "e": "UN Number \u2192 Proper Shipping Name \u2192 Hazard Class \u2192 Packing Group \u2192 Total Quantity. (\u00a7172.201; Manual p. 2-12)"}, {"cat": "M2", "q": "Table 1 HazMat (\u00a7172.504) requires placarding for:", "o": ["1,001 lbs or more", "2,205 lbs or more", "ANY amount", "500 lbs or more"], "c": 2, "e": "Table 1 hazards require placarding for ANY amount. Table 2 requires 1,001 lbs+ aggregate. (Manual p. 2-15)"}, {"cat": "M2", "q": "Is a Class 9 placard required for U.S. domestic transportation?", "o": ["Yes, always", "No", "Only over 2,205 lbs", "Only interstate"], "c": 1, "e": "\u00a7172.504(f)(9): Class 9 placard NOT required for U.S. domestic transportation. (Manual p. 2-15)"}, {"cat": "M3", "q": "Operating authority is required when ALL THREE of which conditions are met?", "o": ["Interstate + For-hire + Non-exempt cargo", "Interstate + 26,001+ lbs + HazMat", "For-hire + Intrastate + Passengers", "Interstate + Private + Property"], "c": 0, "e": "For-hire + Interstate + Non-exempt cargo/passengers. (Manual p. 3-6; Green Book p. 546)"}, {"cat": "M3", "q": "CMV markings must be readable from what distance?", "o": ["25 feet", "50 feet", "75 feet", "100 feet"], "c": 1, "e": "\u00a7390.21: readable from 50 feet during daylight while stationary. (Manual p. 3-4; Green Book p. 473)"}, {"cat": "M3", "q": "How long can you rent a CMV and use the lessor's markings?", "o": ["7 days", "14 days", "30 days or less", "90 days"], "c": 2, "e": "Rentals of 30 days or less may show lessor's info; carrier info in lease agreement carried in vehicle. (\u00a7390.21(e); Manual p. 3-4)"}, {"cat": "M4", "q": "A truck GCWR 30,000 lbs towing trailer GVWR 12,000 lbs requires what CDL class?", "o": ["Class A only", "Class A or B", "Class B only", "No CDL needed"], "c": 0, "e": "GCWR >26,001 with towed unit >10,000 = Group A = Class A CDL required. (Manual p. 4-5; Green Book p. 301)"}, {"cat": "M4", "q": "Which endorsement is required for double/triple trailers?", "o": ["N", "P", "T", "X"], "c": 2, "e": "T = Doubles/Triples. Class A only, written exam required. (\u00a7383.93; Manual p. 4-8)"}, {"cat": "M4", "q": "Tank vehicle endorsement (N) is required for tanks with capacity of at least:", "o": ["500 gal", "750 gal", "1,000 gal", "1,500 gal"], "c": 2, "e": "N endorsement for tanks \u22651,000 gallons or multiple tanks >119 gal with aggregate \u22651,000. (Manual p. 4-8; Green Book p. 331)"}, {"cat": "M4", "q": "How many CDLs may a driver possess?", "o": ["One per state", "Two", "Only one", "Unlimited"], "c": 2, "e": "A driver can have only ONE CDL. (\u00a7383.21; Manual p. 4-3; Green Book p. 305)"}, {"cat": "M4", "q": "A mechanic test-driving a CMV on a public highway needs a CDL:", "o": ["True", "False", "Only if over 26,001 lbs", "Only for interstate"], "c": 0, "e": "A CDL is required for mechanics, shop hands, or occasional drivers on public highways. (\u00a7383.3 Guidance Q2; Manual p. 4-3)"}, {"cat": "M5", "q": "Minimum age for an interstate CMV driver under \u00a7391.11?", "o": ["18", "19", "21", "25"], "c": 2, "e": "Must be at least 21 years old for interstate. (Manual p. 5-3; Green Book p. 504)"}, {"cat": "M5", "q": "How often must a CMV driver be medically examined?", "o": ["Every 12 months", "Every 24 months", "Every 36 months", "Every 48 months"], "c": 1, "e": "Every 24 months (2 years). (\u00a7391.45; Manual p. 5-5; Green Book p. 530)"}, {"cat": "M5", "q": "A CDL driver with medical submitted to the state \u2014 must they carry the medical card?", "o": ["Yes, always", "No \u2014 built into CDL", "Only interstate", "Only with HazMat"], "c": 1, "e": "CDL/CLP drivers no longer need to carry if submitted to state. Non-CDL drivers still must carry. (Manual p. 5-5)"}, {"cat": "M5", "q": "An SPE certificate is valid for up to how many years?", "o": ["1 year", "2 years", "3 years", "5 years"], "c": 1, "e": "SPE valid up to 2 years, renewable 30 days before expiration. (\u00a7391.49; Manual p. 5-6; Green Book p. 532)"}, {"cat": "M5", "q": "A driver found in prohibited status in the Clearinghouse is cited under which section?", "o": ["\u00a7391.15", "\u00a7392.15", "\u00a7395.13", "\u00a7383.51"], "c": 1, "e": "Cite under \u00a7392.15 and place driver OOS. (Manual p. 5-7; Inspection Bulletin 2020-02)"}, {"cat": "M6", "q": "Maximum driving time for property-carrying CMV drivers in a work shift?", "o": ["10 hours", "11 hours", "13 hours", "14 hours"], "c": 1, "e": "11-Hour Rule (\u00a7395.3(a)(3)(i)). (Manual p. 6-8; Green Book p. 628)"}, {"cat": "M6", "q": "The 14-hour clock includes which types of time?", "o": ["Only driving and on-duty", "All time \u2014 on-duty AND off-duty (except qualifying SB pairs)", "Only on-duty time", "Driving time only"], "c": 1, "e": "The 14-hour window counts ALL elapsed time. Off-duty breaks do NOT stop the clock. (Manual p. 6-22)"}, {"cat": "M6", "q": "After how many hours of DRIVING must a 30-minute break be taken?", "o": ["6", "7", "8", "10"], "c": 2, "e": "30-min interruption before accumulating 8 hours driving. (\u00a7395.3(a)(3)(ii); Manual p. 6-43)"}, {"cat": "M6", "q": "Minimum core rest period to start a new work shift (property)?", "o": ["8 consecutive hours", "10 consecutive hours", "12 consecutive hours", "14 consecutive hours"], "c": 1, "e": "At least 10 consecutive hours off duty. (Manual p. 6-8; Green Book p. 628)"}, {"cat": "M6", "q": "The 70-Hour Rule applies to carriers that:", "o": ["Operate 5 days/week", "Operate 6 days/week", "Operate every day of the week", "Operate seasonally"], "c": 2, "e": "70-Hour/8-day = every day. 60-Hour/7-day = not every day. (Manual p. 6-45)"}, {"cat": "M6", "q": "How many consecutive hours off duty reset the 60/70-hour rule?", "o": ["10", "24", "30", "34"], "c": 3, "e": "34+ consecutive hours off duty/SB resets cumulative cycle to zero. (\u00a7395.3(c)(1); Manual p. 6-46)"}, {"cat": "M6", "q": "In the split sleeper berth provision, the longer period must be at least:", "o": ["5 hrs in SB", "6 hrs in SB", "7 hrs in SB", "8 hrs in SB"], "c": 2, "e": "\u22657 hours sleeper berth + \u22652 hours off-duty/SB = minimum 10 total. (\u00a7395.1(g)(1)(i)(E)(ii); Manual p. 6-10)"}, {"cat": "M6", "q": "Driver must notify carrier of ELD malfunction within:", "o": ["8 hours", "12 hours", "24 hours", "48 hours"], "c": 2, "e": "Within 24 hours in writing. (\u00a7395.34; Manual p. 6-66)"}, {"cat": "M6", "q": "Carrier must repair malfunctioning ELD within:", "o": ["3 days", "5 days", "8 days", "14 days"], "c": 2, "e": "Within 8 days (or request extension within 5 days). (\u00a7395.34; Manual p. 6-66)"}, {"cat": "M6", "q": "Short-haul CDL exemption radius is:", "o": ["50 air-miles", "100 air-miles", "150 air-miles", "200 air-miles"], "c": 2, "e": "150 air-mile radius from normal work-reporting location. (\u00a7395.1(e)(1); Manual p. 6-69; Green Book p. 615)"}, {"cat": "M6", "q": "ELD driving violations under 15 minutes are documented as:", "o": ["Standard violations", "Nominal violations", "Warning only", "Not documented"], "c": 1, "e": "More precise than paper's 15-min increments, so <15 min = nominal. (Manual p. 6-68)"}, {"cat": "M6", "q": "ELD tampering discovered any day in prior 7 days results in:", "o": ["Warning", "Citation only", "Citation + OOS", "No action"], "c": 2, "e": "Cite \u00a7395.8(e)(2) + OOS for 10 consecutive hours. (Manual p. 6-91; OOSC Part I, Sec. 9(8))"}, {"cat": "M6", "q": "How many days of RODS must a driver produce at roadside?", "o": ["Current + prior 5", "Current + prior 7", "Current + prior 14", "Current + prior 30"], "c": 1, "e": "Current trip + preceding 7 days. (\u00a7395.8(k)(2); Manual p. 6-103)"}, {"cat": "M6", "q": "Supporting documents must be submitted to carrier within how many days?", "o": ["7 days", "10 days", "13 days", "30 days"], "c": 2, "e": "Within 13 days. (\u00a7395.11; Manual p. 6-103)"}, {"cat": "M6", "q": "Carrier must retain RODS for a minimum of:", "o": ["3 months", "6 months", "12 months", "24 months"], "c": 1, "e": "Minimum 6 months. (\u00a7395.8(k)(1); Manual p. 6-103)"}, {"cat": "M6", "q": "The adverse driving exemption adds how many hours?", "o": ["1 hour", "2 hours", "3 hours", "4 hours"], "c": 1, "e": "+2 hours to driving and/or on-duty time. Conditions must have been unknown at trip start. (\u00a7395.1(b); Manual p. 6-71)"}, {"cat": "M6", "q": "Agricultural operations within 150 air-miles of the source are exempt from:", "o": ["Only RODS", "Only 30-min break", "Only 11/14 hour rules", "ALL aspects of HOS"], "c": 3, "e": "All time within 150 air-miles of source of agricultural commodity = exempt from ALL HOS. (\u00a7395.1(k); Manual p. 6-73)"}, {"cat": "M6", "q": "The 16-hour extension can be used how often?", "o": ["Once per day", "Once per week", "Once per 60/70-hour cycle", "Unlimited"], "c": 2, "e": "Once per cycle, when returning to reporting location for prior 5 days. (\u00a7395.1(o); Manual p. 6-74)"}, {"cat": "M6", "q": "No RODS in possession when required (property carrier) \u2014 OOS duration:", "o": ["8 consecutive hours", "10 consecutive hours", "Until RODS produced", "24 hours"], "c": 1, "e": "Declare OOS for 10 consecutive hours. (OOSC Part I, Sec. 9(4); \u00a7395.8(a)(1))"}, {"cat": "M6", "q": "Which is NOT a valid personal conveyance use?", "o": ["Lodging to restaurant", "Commuting home", "Bypassing rest areas to get closer to destination", "Moving CMV at request of safety official"], "c": 2, "e": "PC cannot be used to bypass available rest areas to advance toward destination. (Manual p. 6-79)"}, {"cat": "M6", "q": "A 30-minute break can be satisfied by which types of time?", "o": ["Off-duty only", "Off-duty or sleeper berth only", "Off-duty, sleeper berth, OR on-duty (not driving)", "Only sleeper berth"], "c": 2, "e": "Can be off-duty, SB, on-duty (not driving), or any combination. (\u00a7395.3(a)(3)(ii); Manual p. 6-43)"}, {"cat": "M7", "q": "How often must a CMV be periodically inspected per \u00a7396.17?", "o": ["Every 6 months", "Every 12 months", "Every 18 months", "Every 24 months"], "c": 1, "e": "At least once every 12 months. (\u00a7396.17; Manual p. 7-4; Green Book p. 689)"}, {"cat": "M7", "q": "Is a U.S. driver required to carry proof of DVIR?", "o": ["Yes, always", "Yes, only CDL", "No \u2014 no requirement", "Only if defects found"], "c": 2, "e": "No requirement in the U.S. to carry proof of DVIR. (Manual p. 7-3)"}, {"cat": "M7", "q": "The inspection report must be completed:", "o": ["Only if violations found", "Only if driver is OOS", "Whether or not violations are found", "Only for Level I inspections"], "c": 2, "e": "Must be completed whether or not violations/defects found. (Manual p. 7-2)"}, {"cat": "OOS", "q": "Per OOSC Part IV, which two OOS order types prohibit BOTH interstate AND intrastate?", "o": ["Imminent Hazard + UNSAT/UNFIT", "New Entrant + Failure to Pay", "Denial of Access + Imminent Hazard", "UNSAT/UNFIT + New Entrant"], "c": 0, "e": "Only Imminent Hazard and UNSAT/UNFIT prohibit both interstate and intrastate. All others are interstate only. (OOSC Part IV p. 79)"}, {"cat": "OOS", "q": "Operating with inactive USDOT number results in:", "o": ["Driver OOS", "Vehicle OOS until USDOT active", "Warning only", "No action"], "c": 1, "e": "Vehicle OOS until USDOT number is active. (\u00a7392.9b(a); OOSC Part IV, Sec. 2.a)"}, {"cat": "OOS", "q": "Federal OOS orders must be verified how before declaring OOS?", "o": ["Driver's word is sufficient", "Online or telephonic verification", "Written documentation only", "No verification needed"], "c": 1, "e": "All OOS orders must be confirmed. Vehicles declared OOS only after online or telephonic verification. (OOSC Part IV p. 79)"}];
+
+let cCat='All',ans={};
+function initQ(){
+const cats=['All',...new Set(Q.map(q=>q.cat))];
+document.getElementById('qCtrl').innerHTML=cats.map(c=>`<button class="qb ${c==='All'?'act':''}" onclick="fQ('${c}',this)">${c}</button>`).join('');
+rQ();
+}
+function fQ(c,b){cCat=c;ans={};document.querySelectorAll('.qb').forEach(x=>x.classList.remove('act'));b.classList.add('act');rQ();}
+function rQ(){
+const f=cCat==='All'?Q:Q.filter(q=>q.cat===cCat);
+document.getElementById('sBar').style.display='flex';
+document.getElementById('scD').textContent=`0/${f.length}`;
+document.getElementById('qCont').innerHTML=f.map((q,i)=>{
+const gi=Q.indexOf(q);
+return `<div class="qd"><div class="qn">${q.cat} · Q${i+1}</div><div class="qt">${q.q}</div>${q.o.map((o,oi)=>`<label class="op" onclick="sel(${gi},${oi},this)">${String.fromCharCode(65+oi)}. ${o}</label>`).join('')}<div class="exp" id="x${gi}">💡 ${q.e}</div></div>`;
+}).join('');
+}
+function sel(qi,oi,el){if(ans[qi]!==undefined)return;document.querySelectorAll(`.qd:nth-child(${Array.from(el.parentNode.parentNode.children).indexOf(el.parentNode)+1}) .op`).forEach(o=>o.classList.remove('sel'));el.classList.add('sel');ans[qi]=oi;}
+function chk(){
+let c=0;const f=cCat==='All'?Q:Q.filter(q=>q.cat===cCat);
+f.forEach((q,i)=>{const gi=Q.indexOf(q);if(ans[gi]===undefined)return;
+const card=document.getElementById('qCont').children[i];
+card.querySelectorAll('.op').forEach((o,oi)=>{if(oi===q.c)o.classList.add('cor');if(oi===ans[gi]&&oi!==q.c)o.classList.add('wrg');});
+if(ans[gi]===q.c)c++;document.getElementById(`x${gi}`).classList.add('show');
+});document.getElementById('scD').textContent=`${c}/${f.length}`;
+}
+function rst(){ans={};rQ();}
+initQ();
+</script>
+</body></html>
